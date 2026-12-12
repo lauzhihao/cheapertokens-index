@@ -1,0 +1,36 @@
+name: Daily Open Data Snapshot
+
+on:
+  schedule:
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest CheaperTokens catalog & generate tables
+        run: node scripts/update-index.mjs
+
+      - name: Commit updated snapshot if changed
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/prices.csv data/providers.csv README.md
+          git commit -m "chore(data): daily snapshot $(date -u +%Y-%m-%d)"
+          git push
