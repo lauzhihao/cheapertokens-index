@@ -1,111 +1,111 @@
 model_slug,display_name,family,provider_slug,provider_name,category,group_name,protocol,input_usd,output_usd,cache_read_usd,cache_write_usd,blended_coding_usd,savings_pct,uptime7_pct,median_ttfb_ms,verified_at
-claude-opus-5-5,Claude Opus 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2,10,0.1,2.5,1.48,50,100,22,2026-12-12T05:53:58.728Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Batch API (-50%),anthropic_messages,2,10,0.1,2.5,1.48,50,100,120,2026-12-11T10:48:39.622Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,4,20,0.2,,2.96,0,100,304,2026-12-12T05:53:59.269Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Standard,anthropic_messages,4,20,0.2,5,2.96,0,100,120,2026-12-11T10:48:39.622Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,amazon-bedrock,Amazon Bedrock (via Cloud Routing),aggregator,Standard,anthropic_messages,4,20,0.2,5,2.96,0,100,52,2026-12-12T05:53:58.759Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,4,20,0.2,5,2.96,0,100,22,2026-12-12T05:53:58.726Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Batch API (-50%),anthropic_messages,1,5,0.05,1.25,0.74,50,100,120,2026-12-11T10:48:39.622Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,22,2026-12-12T05:53:58.722Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,100,120,2026-12-11T10:48:39.622Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,2,10,0.1,,1.48,0,100,304,2026-12-12T05:53:59.266Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,amazon-bedrock,Amazon Bedrock (via Cloud Routing),aggregator,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,100,52,2026-12-12T05:53:58.779Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,22,2026-12-12T05:53:58.720Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Batch API (-50%),anthropic_messages,0.05,0.25,0.005,0.0625,0.039,50,100,120,2026-12-11T10:48:39.622Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,22,2026-12-12T05:53:58.719Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,0.1,0.5,0.01,,0.078,0,100,304,2026-12-12T05:53:59.265Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic API (Official),official,Standard,anthropic_messages,0.1,0.5,0.01,0.125,0.078,0,100,120,2026-12-11T10:48:39.622Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,22,2026-12-12T05:53:58.718Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic API (Official),official,Batch API (-50%),anthropic_messages,4,20,0.1,5,2.88,50,100,120,2026-12-11T10:48:39.622Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,4,20,0.1,5,2.88,50,100,22,2026-12-12T05:53:58.711Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic API (Official),official,Standard,anthropic_messages,8,40,0.2,10,5.76,0,100,120,2026-12-11T10:48:39.622Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,requesty,Requesty,aggregator,Standard,openai_chat,8,40,0.2,10,5.76,0,100,296,2026-12-12T05:54:00.007Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,8,40,0.2,,5.76,0,100,304,2026-12-12T05:53:59.262Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,8,40,0.2,10,5.76,0,100,22,2026-12-12T05:53:58.709Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,100,88,2026-12-11T10:48:39.622Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,100,22,2026-12-12T05:53:58.700Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,amazon-bedrock,Amazon Bedrock (via Cloud Routing),aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,52,2026-12-12T05:53:58.817Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,22,2026-12-12T05:53:58.699Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,8,40,0.4,10,5.92,0,100,88,2026-12-11T10:48:39.622Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,requesty,Requesty,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,296,2026-12-12T05:54:00.001Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,304,2026-12-12T05:53:59.255Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,22,2026-12-12T05:53:58.703Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,88,2026-12-11T10:48:39.622Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,22,2026-12-12T05:53:58.701Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,304,2026-12-12T05:53:59.257Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,amazon-bedrock,Amazon Bedrock (via Cloud Routing),aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,52,2026-12-12T05:53:58.799Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,88,2026-12-11T10:48:39.622Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,requesty,Requesty,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,296,2026-12-12T05:54:00.002Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,100,88,2026-12-11T10:48:39.622Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,100,22,2026-12-12T05:53:58.714Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,requesty,Requesty,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,296,2026-12-12T05:54:00.009Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,304,2026-12-12T05:53:59.263Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,22,2026-12-12T05:53:58.712Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,88,2026-12-11T10:48:39.622Z
-gpt-6-luna,GPT-6 Luna,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,22,2026-12-12T05:53:58.725Z
-gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,88,2026-12-11T10:48:39.622Z
-gpt-6-luna,GPT-6 Luna,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,304,2026-12-12T05:53:59.268Z
-gpt-6-luna,GPT-6 Luna,openai,requesty,Requesty,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,296,2026-12-12T05:54:00.012Z
-gpt-6-luna,GPT-6 Luna,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,22,2026-12-12T05:53:58.723Z
-gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,88,2026-12-11T10:48:39.622Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,2,10,0.2,2.5,1.56,50,100,88,2026-12-11T10:48:39.622Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2.5,15,0.25,3.125,2.2,38,100,22,2026-12-12T05:53:58.733Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,requesty,Requesty,aggregator,Standard,openai_chat,4,20,0.4,5,3.12,0,100,296,2026-12-12T05:54:00.015Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,4,20,0.4,5,3.12,0,100,88,2026-12-11T10:48:39.622Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,5,30,0.5,6.25,4.4,-25,100,304,2026-12-12T05:53:59.273Z
-gpt-5-6-sol,GPT-5.6 Sol,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,5.5,33,0.55,6.875,4.84,-37,100,22,2026-12-12T05:53:58.732Z
-gpt-5,GPT-5,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,0.625,5,0.0625,,0.675,50,100,88,2026-12-11T10:48:39.622Z
-gpt-5,GPT-5,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.625,5,0.0625,,0.675,50,100,22,2026-12-11T11:49:33.768Z
-gpt-5,GPT-5,openai,requesty,Requesty,aggregator,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,296,2026-12-12T05:54:00.018Z
-gpt-5,GPT-5,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,22,2026-12-12T05:53:58.739Z
-gpt-5,GPT-5,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,88,2026-12-11T10:48:39.622Z
-gpt-4-1,GPT-4.1,openai,openai-direct,OpenAI API (Official),official,Batch API (-50%),openai_chat,1,4,0.25,,0.8,50,100,88,2026-12-11T10:48:39.622Z
-gpt-4-1,GPT-4.1,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,4,,,1.4,50,100,22,2026-12-12T05:53:58.742Z
-gpt-4-1,GPT-4.1,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,304,2026-12-12T05:53:59.276Z
-gpt-4-1,GPT-4.1,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,22,2026-12-12T05:53:58.741Z
-gpt-4-1,GPT-4.1,openai,openai-direct,OpenAI API (Official),official,Standard,openai_chat,2,8,0.5,,1.6,0,100,88,2026-12-11T10:48:39.622Z
-gpt-4-1,GPT-4.1,openai,requesty,Requesty,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,296,2026-12-12T05:54:00.019Z
-gemini-4-carbon,Gemini 4 Carbon,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2,10,0.1,0.375,1.48,50,100,22,2026-12-12T05:53:58.708Z
-gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini API (Official),official,Batch API (-50%),gemini,2,10,0.1,0.1875,1.48,50,100,74,2026-12-11T10:48:39.622Z
-gemini-4-carbon,Gemini 4 Carbon,google,requesty,Requesty,aggregator,Standard,openai_chat,4,20,0.2,4,2.96,0,100,296,2026-12-12T05:54:00.006Z
-gemini-4-carbon,Gemini 4 Carbon,google,zenmux,ZenMux,aggregator,Standard,openai_chat,4,20,0.2,,2.96,0,100,304,2026-12-12T05:53:59.260Z
-gemini-4-carbon,Gemini 4 Carbon,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,4,20,0.2,0.375,2.96,0,100,22,2026-12-12T05:53:58.707Z
-gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini API (Official),official,Standard,gemini,4,20,0.2,0.375,2.96,0,100,74,2026-12-11T10:48:39.622Z
-gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini API (Official),official,Batch API (-50%),gemini,1.5,7.5,0.075,0.04165,1.11,50,100,74,2026-12-11T10:48:39.622Z
-gemini-4-neon,Gemini 4 Neon,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1.5,7.5,0.075,0.083333,1.11,50,100,22,2026-12-12T05:53:58.697Z
-gemini-4-neon,Gemini 4 Neon,google,zenmux,ZenMux,aggregator,Standard,openai_chat,3,15,0.15,3.75,2.22,0,100,304,2026-12-12T05:53:59.253Z
-gemini-4-neon,Gemini 4 Neon,google,requesty,Requesty,aggregator,Standard,openai_chat,3,15,0.15,3,2.22,0,100,296,2026-12-12T05:53:59.998Z
-gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini API (Official),official,Standard,gemini,3,15,0.15,0.0833,2.22,0,100,74,2026-12-11T10:48:39.622Z
-gemini-4-neon,Gemini 4 Neon,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,3,15,0.15,0.083333,2.22,0,100,22,2026-12-12T05:53:58.693Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.75,3.75,0.0375,0.083333,0.555,50,100,22,2026-12-12T05:53:58.705Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini API (Official),official,Batch API (-50%),gemini,0.75,3.75,0.0375,0.04165,0.555,50,100,74,2026-12-11T10:48:39.622Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,1.5,7.5,0.075,0.083333,1.11,0,100,22,2026-12-12T05:53:58.704Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,requesty,Requesty,aggregator,Standard,openai_chat,1.5,7.5,0.075,1.5,1.11,0,100,296,2026-12-12T05:54:00.004Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,zenmux,ZenMux,aggregator,Standard,openai_chat,1.5,7.5,0.075,1.875,1.11,0,100,304,2026-12-12T05:53:59.259Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini API (Official),official,Standard,gemini,1.5,7.5,0.075,0.0833,1.11,0,100,74,2026-12-11T10:48:39.622Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,google-direct,Google Gemini API (Official),official,Batch API (-50%),gemini,1,6,,,1.6,50,100,74,2026-12-11T10:48:39.622Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,6,,,1.6,50,100,22,2026-12-12T05:53:58.738Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,requesty,Requesty,aggregator,Standard,openai_chat,2,12,0.2,4.5,1.76,0,100,296,2026-12-12T05:54:00.016Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,zenmux,ZenMux,aggregator,Standard,openai_chat,2,12,0.2,,1.76,0,100,304,2026-12-12T05:53:59.275Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,12,0.2,0.375,1.76,0,100,22,2026-12-12T05:53:58.736Z
-gemini-3-1-pro,Gemini 3.1 Pro,google,google-direct,Google Gemini API (Official),official,Standard,gemini,2,12,,,3.2,0,100,74,2026-12-11T10:48:39.622Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.26885,1.5579,0.24,,0.4016,80,100,22,2026-12-12T05:53:58.735Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,zenmux,ZenMux,aggregator,Standard,openai_chat,0.66,1.98,0.022,,0.3476,50,100,304,2026-12-12T05:53:59.272Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek API (Official),official,Off-Peak (-50%),openai_chat,0.66,1.98,0.022,,0.3476,50,100,315,2026-12-11T10:48:39.622Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,siliconflow,SiliconFlow (硅基流动),serverless,Standard,openai_chat,0.9,1.7,0.08,,0.414,32,100,119,2026-12-12T05:53:58.907Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek API (Official),official,Standard,openai_chat,1.32,3.96,0.044,,0.6952,0,100,315,2026-12-11T10:48:39.622Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepinfra,DeepInfra,serverless,Standard,openai_chat,1.95,3.9,0.15,,0.9,-48,100,263,2026-12-12T05:53:58.913Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.035,0.149,0.0029,,0.0242,88,100,22,2026-12-12T05:53:58.716Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepinfra,DeepInfra,serverless,Standard,openai_chat,0.098,0.294,0.00294,,0.0514,67,100,263,2026-12-12T05:53:58.872Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,requesty,Requesty,aggregator,Standard,openai_chat,0.098,0.294,0.00294,,0.0514,67,100,296,2026-12-12T05:54:00.010Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,siliconflow,SiliconFlow (硅基流动),serverless,Standard,openai_chat,0.15,0.6,0.003,,0.0924,50,100,119,2026-12-12T05:53:58.876Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.15,0.6,0.003,,0.0924,50,100,22,2026-12-12T05:53:58.715Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek API (Official),official,Off-Peak (-50%),openai_chat,0.15,0.6,0.003,,0.0924,50,100,315,2026-12-11T10:48:39.622Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek API (Official),official,Standard,openai_chat,0.3,1.2,0.006,,0.1848,0,100,315,2026-12-11T10:48:39.622Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,together-ai,Together AI,serverless,Standard,openai_chat,0.6,2.4,0.012,,0.3696,-100,100,91,2026-12-12T05:53:58.886Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,fireworks-ai,Fireworks AI,serverless,Standard,openai_chat,1.2,4.8,0.024,,0.7392,-300,98.8,36,2026-12-12T05:53:58.887Z
-grok-4-6,Grok 4.6,grok,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1.6,4.8,0.4,,1.12,20,100,22,2026-12-12T05:53:58.730Z
-grok-4-6,Grok 4.6,grok,requesty,Requesty,aggregator,Standard,openai_chat,2,6,0.5,2,1.4,0,100,296,2026-12-12T05:54:00.013Z
-grok-4-6,Grok 4.6,grok,xai-direct,xAI Grok API (Official),official,Standard,openai_chat,2,6,0.5,,1.4,0,100,94,2026-12-11T10:48:39.622Z
-grok-4-6,Grok 4.6,grok,zenmux,ZenMux,aggregator,Standard,openai_chat,2,6,0.5,,1.4,0,100,304,2026-12-12T05:53:59.270Z
-grok-4-6,Grok 4.6,grok,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,6,0.5,,1.4,0,100,22,2026-12-12T05:53:58.729Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,2,10,0.1,2.5,1.48,50,99.5,119,2026-12-11T10:48:39.622Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2,10,0.1,2.5,1.48,50,100,20,2026-12-13T13:55:50.231Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,amazon-bedrock,Amazon Bedrock,aggregator,Standard,anthropic_messages,4,20,0.2,5,2.96,0,100,52,2026-12-13T13:55:50.260Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,4,20,0.2,5,2.96,0,100,20,2026-12-13T13:55:50.229Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,4,20,0.2,5,2.96,0,99.5,119,2026-12-11T10:48:39.622Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,4,20,0.2,,2.96,0,100,306,2026-12-13T13:55:50.737Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,1,5,0.05,1.25,0.74,50,99.5,119,2026-12-11T10:48:39.622Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,20,2026-12-13T13:55:50.226Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,99.5,119,2026-12-11T10:48:39.622Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,2,10,0.1,,1.48,0,100,306,2026-12-13T13:55:50.734Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,20,2026-12-13T13:55:50.225Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,amazon-bedrock,Amazon Bedrock,aggregator,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,100,52,2026-12-13T13:55:50.278Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,0.05,0.25,0.005,0.0625,0.039,50,99.5,119,2026-12-11T10:48:39.622Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,20,2026-12-13T13:55:50.224Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,0.1,0.5,0.01,,0.078,0,100,306,2026-12-13T13:55:50.733Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,0.1,0.5,0.01,0.125,0.078,0,99.5,119,2026-12-11T10:48:39.622Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,20,2026-12-13T13:55:50.223Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,4,20,0.1,5,2.88,50,99.5,119,2026-12-11T10:48:39.622Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,4,20,0.1,5,2.88,50,100,20,2026-12-13T13:55:50.217Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,8,40,0.2,10,5.76,0,99.5,119,2026-12-11T10:48:39.622Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,zenmux,ZenMux,aggregator,Standard,openai_chat,8,40,0.2,,5.76,0,100,306,2026-12-13T13:55:50.731Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,requesty,Requesty,aggregator,Standard,openai_chat,8,40,0.2,10,5.76,0,100,296,2026-12-13T13:55:51.444Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,openrouter,OpenRouter,aggregator,Standard,openai_chat,8,40,0.2,10,5.76,0,100,20,2026-12-13T13:55:50.216Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,100,82,2026-12-11T10:48:39.622Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,100,20,2026-12-13T13:55:50.200Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,amazon-bedrock,Amazon Bedrock,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,52,2026-12-13T13:55:50.318Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,20,2026-12-13T13:55:50.198Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,requesty,Requesty,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,296,2026-12-13T13:55:51.437Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,8,40,0.4,10,5.92,0,100,82,2026-12-11T10:48:39.622Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,8,40,0.4,10,5.92,0,100,306,2026-12-13T13:55:50.725Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,82,2026-12-11T10:48:39.622Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,100,20,2026-12-13T13:55:50.209Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,amazon-bedrock,Amazon Bedrock,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,52,2026-12-13T13:55:50.296Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,20,2026-12-13T13:55:50.207Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,82,2026-12-11T10:48:39.622Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,306,2026-12-13T13:55:50.727Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,requesty,Requesty,aggregator,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,296,2026-12-13T13:55:51.440Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,100,82,2026-12-11T10:48:39.622Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,100,20,2026-12-13T13:55:50.219Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,306,2026-12-13T13:55:50.732Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,requesty,Requesty,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,296,2026-12-13T13:55:51.446Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,20,2026-12-13T13:55:50.218Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,82,2026-12-11T10:48:39.622Z
+gpt-6-luna,GPT-6 Luna,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,20,2026-12-13T13:55:50.228Z
+gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,100,82,2026-12-11T10:48:39.622Z
+gpt-6-luna,GPT-6 Luna,openai,requesty,Requesty,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,296,2026-12-13T13:55:51.448Z
+gpt-6-luna,GPT-6 Luna,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,306,2026-12-13T13:55:50.735Z
+gpt-6-luna,GPT-6 Luna,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,20,2026-12-13T13:55:50.227Z
+gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,82,2026-12-11T10:48:39.622Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,2,10,0.2,2.5,1.56,50,100,82,2026-12-11T10:48:39.622Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2.5,15,0.25,3.125,2.2,38,100,20,2026-12-13T13:55:50.235Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,4,20,0.4,5,3.12,0,100,82,2026-12-11T10:48:39.622Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,requesty,Requesty,aggregator,Standard,openai_chat,4,20,0.4,5,3.12,0,100,296,2026-12-13T13:55:51.451Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,5,30,0.5,6.25,4.4,-25,100,306,2026-12-13T13:55:50.740Z
+gpt-5-6-sol,GPT-5.6 Sol,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,5.5,33,0.55,6.875,4.84,-37,100,20,2026-12-13T13:55:50.234Z
+gpt-5,GPT-5,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.625,5,0.0625,,0.675,50,100,82,2026-12-11T10:48:39.622Z
+gpt-5,GPT-5,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.625,5,0.0625,,0.675,50,100,20,2026-12-11T11:49:33.768Z
+gpt-5,GPT-5,openai,requesty,Requesty,aggregator,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,296,2026-12-13T13:55:51.454Z
+gpt-5,GPT-5,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,20,2026-12-13T13:55:50.241Z
+gpt-5,GPT-5,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,1.25,10,0.125,,1.35,0,100,82,2026-12-11T10:48:39.622Z
+gpt-4-1,GPT-4.1,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,1,4,0.25,,0.8,50,100,82,2026-12-11T10:48:39.622Z
+gpt-4-1,GPT-4.1,openai,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,4,,,1.4,50,100,20,2026-12-13T13:55:50.243Z
+gpt-4-1,GPT-4.1,openai,requesty,Requesty,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,296,2026-12-13T13:55:51.455Z
+gpt-4-1,GPT-4.1,openai,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,20,2026-12-13T13:55:50.242Z
+gpt-4-1,GPT-4.1,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,2,8,0.5,,1.6,0,100,82,2026-12-11T10:48:39.622Z
+gpt-4-1,GPT-4.1,openai,zenmux,ZenMux,aggregator,Standard,openai_chat,2,8,0.5,,1.6,0,100,306,2026-12-13T13:55:50.743Z
+gemini-4-carbon,Gemini 4 Carbon,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,2,10,0.1,0.375,1.48,50,100,20,2026-12-13T13:55:50.214Z
+gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,2,10,0.1,0.1875,1.48,50,100,72,2026-12-11T10:48:39.622Z
+gemini-4-carbon,Gemini 4 Carbon,google,requesty,Requesty,aggregator,Standard,openai_chat,4,20,0.2,4,2.96,0,100,296,2026-12-13T13:55:51.443Z
+gemini-4-carbon,Gemini 4 Carbon,google,zenmux,ZenMux,aggregator,Standard,openai_chat,4,20,0.2,,2.96,0,100,306,2026-12-13T13:55:50.730Z
+gemini-4-carbon,Gemini 4 Carbon,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,4,20,0.2,0.375,2.96,0,100,20,2026-12-13T13:55:50.213Z
+gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Standard,gemini,4,20,0.2,0.375,2.96,0,100,72,2026-12-11T10:48:39.622Z
+gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,1.5,7.5,0.075,0.04165,1.11,50,100,72,2026-12-11T10:48:39.622Z
+gemini-4-neon,Gemini 4 Neon,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1.5,7.5,0.075,0.083333,1.11,50,100,20,2026-12-13T13:55:50.197Z
+gemini-4-neon,Gemini 4 Neon,google,zenmux,ZenMux,aggregator,Standard,openai_chat,3,15,0.15,3.75,2.22,0,100,306,2026-12-13T13:55:50.723Z
+gemini-4-neon,Gemini 4 Neon,google,requesty,Requesty,aggregator,Standard,openai_chat,3,15,0.15,3,2.22,0,100,296,2026-12-13T13:55:51.432Z
+gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Standard,gemini,3,15,0.15,0.0833,2.22,0,100,72,2026-12-11T10:48:39.622Z
+gemini-4-neon,Gemini 4 Neon,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,3,15,0.15,0.083333,2.22,0,100,20,2026-12-13T13:55:50.191Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.75,3.75,0.0375,0.083333,0.555,50,100,20,2026-12-13T13:55:50.211Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,0.75,3.75,0.0375,0.04165,0.555,50,100,72,2026-12-11T10:48:39.622Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,1.5,7.5,0.075,0.083333,1.11,0,100,20,2026-12-13T13:55:50.210Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,requesty,Requesty,aggregator,Standard,openai_chat,1.5,7.5,0.075,1.5,1.11,0,100,296,2026-12-13T13:55:51.442Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,zenmux,ZenMux,aggregator,Standard,openai_chat,1.5,7.5,0.075,1.875,1.11,0,100,306,2026-12-13T13:55:50.728Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Standard,gemini,1.5,7.5,0.075,0.0833,1.11,0,100,72,2026-12-11T10:48:39.622Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,1,6,,,1.6,50,100,72,2026-12-11T10:48:39.622Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1,6,,,1.6,50,100,20,2026-12-13T13:55:50.239Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,zenmux,ZenMux,aggregator,Standard,openai_chat,2,12,0.2,,1.76,0,100,306,2026-12-13T13:55:50.741Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,requesty,Requesty,aggregator,Standard,openai_chat,2,12,0.2,4.5,1.76,0,100,296,2026-12-13T13:55:51.453Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,12,0.2,0.375,1.76,0,100,20,2026-12-13T13:55:50.238Z
+gemini-3-1-pro,Gemini 3.1 Pro,google,google-direct,Google Gemini Official API,official,Standard,gemini,2,12,,,3.2,0,100,72,2026-12-11T10:48:39.622Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,zenmux,ZenMux,aggregator,Standard,openai_chat,0.66,1.98,0.022,,0.3476,50,100,306,2026-12-13T13:55:50.739Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.66,1.98,0.022,,0.3476,50,99.5,321,2026-12-11T10:48:39.622Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.89,1.5069,0.2,,0.4887,33,100,20,2026-12-13T13:55:50.236Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,siliconflow,SiliconFlow,serverless,Standard,openai_chat,0.9,1.7,0.08,,0.414,32,100,115,2026-12-13T13:55:50.398Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,1.32,3.96,0.044,,0.6952,0,99.5,321,2026-12-11T10:48:39.622Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepinfra,DeepInfra,serverless,Standard,openai_chat,1.95,3.9,0.15,,0.9,-48,99.5,262,2026-12-13T13:55:50.402Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,0.035,0.149,0.0029,,0.0242,88,100,20,2026-12-13T13:55:50.222Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepinfra,DeepInfra,serverless,Standard,openai_chat,0.098,0.294,0.00294,,0.0514,67,99.5,262,2026-12-13T13:55:50.360Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,requesty,Requesty,aggregator,Standard,openai_chat,0.098,0.294,0.00294,,0.0514,67,100,296,2026-12-13T13:55:51.447Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,siliconflow,SiliconFlow,serverless,Standard,openai_chat,0.15,0.6,0.003,,0.0924,50,100,115,2026-12-13T13:55:50.364Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,openrouter,OpenRouter,aggregator,Standard,openai_chat,0.15,0.6,0.003,,0.0924,50,100,20,2026-12-13T13:55:50.220Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.15,0.6,0.003,,0.0924,50,99.5,321,2026-12-11T10:48:39.622Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,0.3,1.2,0.006,,0.1848,0,99.5,321,2026-12-11T10:48:39.622Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,together-ai,Together AI,serverless,Standard,openai_chat,0.6,2.4,0.012,,0.3696,-100,100,87,2026-12-13T13:55:50.372Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,fireworks-ai,Fireworks AI,serverless,Standard,openai_chat,1.2,4.8,0.024,,0.7392,-300,99.1,36,2026-12-13T13:55:50.373Z
+grok-4-6,Grok 4.6,grok,openrouter,OpenRouter,aggregator,Batch API (-50%),openai_chat,1.6,4.8,0.4,,1.12,20,100,20,2026-12-13T13:55:50.233Z
+grok-4-6,Grok 4.6,grok,zenmux,ZenMux,aggregator,Standard,openai_chat,2,6,0.5,,1.4,0,100,306,2026-12-13T13:55:50.738Z
+grok-4-6,Grok 4.6,grok,xai-direct,xAI Grok Official API,official,Standard,openai_chat,2,6,0.5,,1.4,0,100,90,2026-12-11T10:48:39.622Z
+grok-4-6,Grok 4.6,grok,requesty,Requesty,aggregator,Standard,openai_chat,2,6,0.5,2,1.4,0,100,296,2026-12-13T13:55:51.450Z
+grok-4-6,Grok 4.6,grok,openrouter,OpenRouter,aggregator,Standard,openai_chat,2,6,0.5,,1.4,0,100,20,2026-12-13T13:55:50.232Z
