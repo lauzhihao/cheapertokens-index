@@ -1,17 +1,22 @@
 slug,name,name_zh,category,api_host,protocols,payment_methods,uptime7_pct,median_ttfb_ms,samples7,website_url
-amazon-bedrock,Amazon Bedrock,Amazon Bedrock 云托管通道,aggregator,bedrock-runtime.us-east-1.amazonaws.com,anthropic_messages|openai_chat,AWS Billing|Enterprise Invoice,100,52,218,https://aws.amazon.com/bedrock/
-openrouter,OpenRouter,OpenRouter,aggregator,openrouter.ai,openai_chat|openai_responses|anthropic_messages,Card|Crypto|Invoice|BYOK,100,20,218,https://openrouter.ai
-requesty,Requesty,Requesty,aggregator,router.requesty.ai,openai_chat|anthropic_messages,Card|Invoice,100,296,218,https://www.requesty.ai
-zenmux,ZenMux,ZenMux,aggregator,zenmux.ai,openai_chat|openai_responses|anthropic_messages,Card|Alipay|Crypto,100,306,218,https://zenmux.ai
-anthropic-direct,Anthropic Official API,Anthropic 官方 API,official,api.anthropic.com,anthropic_messages,Card|Enterprise Invoice,99.5,119,218,https://www.anthropic.com/api
-deepseek-direct,DeepSeek Official API,DeepSeek 官方 API,official,api.deepseek.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,99.5,321,218,https://platform.deepseek.com
-google-direct,Google Gemini Official API,Google Gemini 官方 API,official,generativelanguage.googleapis.com,gemini|openai_chat,Card|GCP Billing,100,72,218,https://ai.google.dev
-openai-direct,OpenAI Official API,OpenAI 官方 API,official,api.openai.com,openai_chat|openai_responses,Card|Enterprise Invoice,100,82,218,https://platform.openai.com
-xai-direct,xAI Grok Official API,xAI Grok 官方 API,official,api.x.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,100,90,218,https://x.ai/api
-302-ai,302.AI,302.AI,relay,api.302.ai,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card|Crypto,99.5,479,218,https://302.ai
-aihubmix,AiHubMix,AiHubMix,relay,aihubmix.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card,99.5,86,218,https://aihubmix.com
-dmxapi,DMXAPI,DMXAPI,relay,www.dmxapi.cn,openai_chat|anthropic_messages,Alipay|WeChat Pay|Invoice,99.5,602,218,https://www.dmxapi.cn
-deepinfra,DeepInfra,DeepInfra,serverless,api.deepinfra.com,openai_chat,Card|Invoice,99.5,262,218,https://deepinfra.com
-fireworks-ai,Fireworks AI,Fireworks AI,serverless,api.fireworks.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,99.1,36,218,https://fireworks.ai
-siliconflow,SiliconFlow,硅基流动 SiliconFlow,serverless,api.siliconflow.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,100,115,218,https://siliconflow.cn
-together-ai,Together AI,Together AI,serverless,api.together.xyz,openai_chat,Card|Enterprise Invoice,100,87,218,https://www.together.ai
+amazon-bedrock,Amazon Bedrock,Amazon Bedrock 云托管通道,aggregator,bedrock-runtime.us-east-1.amazonaws.com,anthropic_messages|openai_chat,AWS Billing|Enterprise Invoice,100,15,366,https://aws.amazon.com/bedrock/
+openrouter,OpenRouter,OpenRouter,aggregator,openrouter.ai,openai_chat|openai_responses|anthropic_messages,Card|Crypto|Invoice|BYOK,100,14,366,https://openrouter.ai
+requesty,Requesty,Requesty,aggregator,router.requesty.ai,openai_chat|anthropic_messages,Card|Invoice,100,92,366,https://www.requesty.ai
+zenmux,ZenMux,ZenMux,aggregator,zenmux.ai,openai_chat|openai_responses|anthropic_messages,Card|Alipay|Crypto,99.7,193,366,https://zenmux.ai
+anthropic-direct,Anthropic Official API,Anthropic 官方 API,official,api.anthropic.com,anthropic_messages,Card|Enterprise Invoice,99.5,77,366,https://www.anthropic.com/api
+deepseek-direct,DeepSeek Official API,DeepSeek 官方 API,official,api.deepseek.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,99.7,175,366,https://platform.deepseek.com
+google-direct,Google Gemini Official API,Google Gemini 官方 API,official,generativelanguage.googleapis.com,gemini|openai_chat,Card|GCP Billing,100,46,366,https://ai.google.dev
+openai-direct,OpenAI Official API,OpenAI 官方 API,official,api.openai.com,openai_chat|openai_responses,Card|Enterprise Invoice,100,63,366,https://platform.openai.com
+xai-direct,xAI Grok Official API,xAI Grok 官方 API,official,api.x.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,99.7,58,366,https://x.ai/api
+302-ai,302.AI,302.AI,relay,api.302.ai,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card|Crypto,99.5,51,366,https://302.ai
+aihubmix,AiHubMix,AiHubMix,relay,aihubmix.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card,99.5,54,366,https://aihubmix.com
+codeproxy,CodeProxy,CodeProxy,relay,codeproxy.dev,openai_chat|openai_responses|anthropic_messages,Alipay|WeChat Pay|Invoice,100,67,65,https://codeproxy.dev
+coderelay,CodeRelay,CodeRelay,relay,cdn.coderelay.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,126,69,https://cdn.coderelay.cn
+dmxapi,DMXAPI,DMXAPI,relay,www.dmxapi.cn,openai_chat|anthropic_messages,Alipay|WeChat Pay|Invoice,99.7,64,366,https://www.dmxapi.cn
+neko-api,Neko API,猫肥 Neko API,relay,api.999555999.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|PayPal|Crypto,100,23,69,https://www.999555999.com
+niulai-api,Niulai API,牛来API,relay,niulaiapi.online,openai_chat|openai_responses|gemini,Alipay|WeChat Pay,100,31,69,https://niulaiapi.online
+qyapi,QYapi,QYapi,relay,qyapi.cjyyswq.com,openai_chat|openai_responses,Alipay|WeChat Pay,98.6,51,69,https://qyapi.cjyyswq.com
+deepinfra,DeepInfra,DeepInfra,serverless,api.deepinfra.com,openai_chat,Card|Invoice,99.5,117,366,https://deepinfra.com
+fireworks-ai,Fireworks AI,Fireworks AI,serverless,api.fireworks.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,99.5,4,366,https://fireworks.ai
+siliconflow,SiliconFlow,硅基流动 SiliconFlow,serverless,api.siliconflow.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,99.7,83,366,https://siliconflow.cn
+together-ai,Together AI,Together AI,serverless,api.together.xyz,openai_chat,Card|Enterprise Invoice,99.7,57,366,https://www.together.ai
