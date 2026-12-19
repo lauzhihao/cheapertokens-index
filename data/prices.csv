@@ -1,134 +1,313 @@
 model_slug,display_name,family,provider_slug,provider_name,category,group_name,protocol,input_usd,output_usd,cache_read_usd,cache_write_usd,blended_coding_usd,savings_pct,uptime7_pct,median_ttfb_ms,verified_at
-claude-opus-5-5,Claude Opus 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.715028,3.57514,0.035751,0.893785,0.5291,82,100,23,2026-12-18T06:51:13.673Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.893785,4.468925,0.148964,1.117231,0.7448,78,99.9,56,2026-12-18T06:51:17.281Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,3.2,16,0.16,4,2.368,20,100,185,2026-12-18T06:51:19.094Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.887826,4.439132,,,1.3317,78,100,127,2026-12-18T06:51:15.275Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,poloapi,PoloAPI,relay,Standard,anthropic_messages,1.072542,5.36271,,,1.6088,73,100,64,2026-12-18T06:51:18.843Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,1.489642,7.448208,,,2.2345,63,100,55,2026-12-18T06:51:17.447Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,4.4,22,0.22,5.5,3.256,-10,100,140,2026-12-18T06:51:17.890Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,6,30,0.3,7.5,4.44,-50,100,67,2026-12-18T06:51:18.849Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,6,30,,,9,-50,100,116,2026-12-18T06:51:18.430Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,2,10,0.1,2.5,1.48,50,99.8,89,2026-12-18T06:50:53.073Z
-claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,4,20,0.2,5,2.96,0,99.8,89,2026-12-18T06:50:53.073Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,1.430056,7.15028,0.035751,1.78757,1.0296,82,100,23,2026-12-18T06:51:13.670Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,1.340677,7.448208,0.059586,1.78757,1.0606,83,99.9,56,2026-12-18T06:51:17.290Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,6.4,32,0.16,8,4.608,20,100,185,2026-12-18T06:51:19.091Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,1.775653,8.878264,,,2.6635,78,100,127,2026-12-18T06:51:15.273Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,2.979283,14.896416,,,4.4689,63,100,55,2026-12-18T06:51:17.463Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,8.8,44,0.22,11,6.336,-10,100,140,2026-12-18T06:51:17.884Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,12,60,0.3,15,8.64,-50,100,67,2026-12-18T06:51:18.851Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,api2d,API2D,relay,Standard,anthropic_messages,12,60,,,18,-50,100,116,2026-12-18T06:51:18.427Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,4,20,0.1,5,2.88,50,99.8,89,2026-12-18T06:50:53.073Z
-claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,8,40,0.2,10,5.76,0,99.8,89,2026-12-18T06:50:53.073Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.357514,1.78757,0.017876,0.446892,0.2646,82,100,23,2026-12-18T06:51:13.676Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.595857,2.979283,0.148964,0.573512,0.5363,70,99.9,56,2026-12-18T06:51:17.284Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,1.6,8,0.08,2,1.184,20,100,185,2026-12-18T06:51:19.089Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.443913,2.219566,,,0.6659,78,100,127,2026-12-18T06:51:15.276Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,poloapi,PoloAPI,relay,Standard,anthropic_messages,0.536271,2.681355,,,0.8044,73,100,64,2026-12-18T06:51:18.841Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,0.744821,3.724104,,,1.1172,63,100,55,2026-12-18T06:51:17.454Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,2.2,11,0.11,2.75,1.628,-10,100,140,2026-12-18T06:51:17.891Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,3,15,0.15,3.75,2.22,-50,100,67,2026-12-18T06:51:18.853Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,3,15,,,4.5,-50,100,116,2026-12-18T06:51:18.428Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,1,5,0.05,1.25,0.74,50,99.8,89,2026-12-18T06:50:53.073Z
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,99.8,89,2026-12-18T06:50:53.073Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.017876,0.089378,0.001788,0.022345,0.0139,82,100,23,2026-12-18T06:51:13.671Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,0.08,0.4,0.008,0.1,0.0624,20,100,185,2026-12-18T06:51:19.092Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.119171,0.595857,0.007448,0.029793,0.0894,-19,99.9,56,2026-12-18T06:51:17.286Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.022196,0.110978,,,0.0333,78,100,127,2026-12-18T06:51:15.260Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,0.037241,0.186205,,,0.0559,63,100,55,2026-12-18T06:51:17.452Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,0.11,0.55,0.011,0.1375,0.0858,-10,100,140,2026-12-18T06:51:17.888Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,0.15,0.75,0.015,0.1875,0.117,-50,100,67,2026-12-18T06:51:18.854Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,0.15,0.75,,,0.225,-50,100,116,2026-12-18T06:51:18.432Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,0.05,0.25,0.005,0.0625,0.039,50,99.8,89,2026-12-18T06:50:53.073Z
-claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,0.1,0.5,0.01,0.125,0.078,0,99.8,89,2026-12-18T06:50:53.073Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,neko-api,Neko API,relay,Standard,openai_chat,0.143006,0.715028,0.00715,0.178757,0.1058,98,100,23,2026-12-18T06:51:13.662Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.744821,2.681355,0.037241,0.893785,0.4469,91,99.9,56,2026-12-18T06:51:17.299Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,poixe,Poixe AI,relay,Standard,openai_chat,6.4,32,0.32,8,4.736,20,100,185,2026-12-18T06:51:19.105Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25026,1.251299,,,0.3754,97,100,127,2026-12-18T06:51:15.271Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.595857,2.979283,,,0.8938,93,100,55,2026-12-18T06:51:17.460Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,7.2,36,0.36,9,5.328,10,100,140,2026-12-18T06:51:17.910Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,closeai,CloseAI,relay,Standard,openai_chat,12,60,0.6,15,8.88,-50,100,67,2026-12-18T06:51:18.856Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,api2d,API2D,relay,Standard,openai_chat,12,60,,,18,-50,100,116,2026-12-18T06:51:18.418Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-3-astra,GPT-6.3 Astra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,8,40,0.4,10,5.92,0,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,neko-api,Neko API,relay,Standard,openai_chat,0.035751,0.178757,0.001788,,0.0265,98,100,23,2026-12-18T06:51:13.661Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.297928,0.744821,0.010427,0.238343,0.1424,85,99.9,56,2026-12-18T06:51:17.295Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,poixe,Poixe AI,relay,Standard,openai_chat,1.6,8,0.08,2,1.184,20,100,185,2026-12-18T06:51:19.102Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25026,1.251299,,,0.3754,87,100,127,2026-12-18T06:51:15.264Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.148964,0.744821,,,0.2234,93,100,55,2026-12-18T06:51:17.459Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,1.8,9,0.09,2.25,1.332,10,100,140,2026-12-18T06:51:17.908Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,closeai,CloseAI,relay,Standard,openai_chat,3,15,0.15,3.75,2.22,-50,100,67,2026-12-18T06:51:18.864Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,api2d,API2D,relay,Standard,openai_chat,3,15,,,4.5,-50,100,116,2026-12-18T06:51:18.424Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,2,10,0.1,2.5,1.48,0,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,neko-api,Neko API,relay,Standard,openai_chat,0.143006,0.715028,0.00715,,0.1058,98,100,23,2026-12-18T06:51:13.659Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.744821,2.830319,0.044689,0.923578,0.4677,91,99.9,56,2026-12-18T06:51:17.297Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,poixe,Poixe AI,relay,Standard,openai_chat,6.4,32,0.32,8,4.736,20,100,185,2026-12-18T06:51:19.100Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25026,1.251299,,,0.3754,97,100,127,2026-12-18T06:51:15.270Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.595857,2.979283,,,0.8938,93,100,55,2026-12-18T06:51:17.457Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,7.2,36,0.36,9,5.328,10,100,140,2026-12-18T06:51:17.907Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,closeai,CloseAI,relay,Standard,openai_chat,12,60,0.6,15,8.88,-50,100,67,2026-12-18T06:51:18.865Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,api2d,API2D,relay,Standard,openai_chat,12,60,,,18,-50,100,116,2026-12-18T06:51:18.422Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,8,40,0.4,10,5.92,0,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.052137,0.044689,0.014896,0.186205,0.0268,95,99.9,56,2026-12-18T06:51:17.288Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,poixe,Poixe AI,relay,Standard,openai_chat,0.8,4,0.04,1,0.592,20,100,185,2026-12-18T06:51:19.104Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.074482,0.37241,,,0.1117,93,100,55,2026-12-18T06:51:17.450Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,poloapi,PoloAPI,relay,Standard,openai_chat,0.238343,1.191713,,,0.3575,76,100,64,2026-12-18T06:51:18.836Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.9,4.5,0.045,1.125,0.666,10,100,140,2026-12-18T06:51:17.905Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,closeai,CloseAI,relay,Standard,openai_chat,1.5,7.5,0.075,1.875,1.11,-50,100,67,2026-12-18T06:51:18.866Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,1,5,0.05,1.25,0.74,0,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-luna,GPT-6 Luna,openai,neko-api,Neko API,relay,Standard,openai_chat,0.003724,0.018621,0.000372,0.004655,0.0029,96,100,23,2026-12-18T06:51:13.665Z
-gpt-6-luna,GPT-6 Luna,openai,poixe,Poixe AI,relay,Standard,openai_chat,0.08,0.4,0.008,0.1,0.0624,20,100,185,2026-12-18T06:51:19.107Z
-gpt-6-luna,GPT-6 Luna,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.09,0.45,0.009,0.1125,0.0702,10,100,140,2026-12-18T06:51:17.904Z
-gpt-6-luna,GPT-6 Luna,openai,closeai,CloseAI,relay,Standard,openai_chat,0.15,0.75,0.015,0.1875,0.117,-50,100,67,2026-12-18T06:51:18.857Z
-gpt-6-luna,GPT-6 Luna,openai,api2d,API2D,relay,Standard,openai_chat,0.15,0.75,,,0.225,-50,100,116,2026-12-18T06:51:18.425Z
-gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,99.8,80,2026-12-18T06:50:53.073Z
-gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,99.8,80,2026-12-18T06:50:53.073Z
-gemini-4-carbon,Gemini 4 Carbon,google,codeproxy,CodeProxy,relay,Standard,gemini,0.134068,0.595857,0.005959,0.005959,0.0912,97,99.9,56,2026-12-18T06:51:17.292Z
-gemini-4-carbon,Gemini 4 Carbon,google,packyapi,PackyAPI,relay,Standard,gemini,0.476685,2.383427,,,0.715,88,100,55,2026-12-18T06:51:17.462Z
-gemini-4-carbon,Gemini 4 Carbon,google,ohmygpt,OhMyGPT,relay,Standard,gemini,1.8,9,0.09,,1.332,55,100,140,2026-12-18T06:51:17.897Z
-gemini-4-carbon,Gemini 4 Carbon,google,poloapi,PoloAPI,relay,Standard,gemini,0.595857,2.979283,,,0.8938,85,100,64,2026-12-18T06:51:18.839Z
-gemini-4-carbon,Gemini 4 Carbon,google,closeai,CloseAI,relay,Standard,gemini,6,30,0.3,0.5625,4.44,-50,100,67,2026-12-18T06:51:18.859Z
-gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,2,10,0.1,0.1875,1.48,50,100,33,2026-12-18T06:50:53.073Z
-gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Standard,gemini,4,20,0.2,0.375,2.96,0,100,33,2026-12-18T06:50:53.073Z
-gemini-4-neon,Gemini 4 Neon,google,neko-api,Neko API,relay,Standard,gemini,0.223446,1.117231,0.011172,0.223446,0.1653,93,100,23,2026-12-18T06:51:13.668Z
-gemini-4-neon,Gemini 4 Neon,google,poixe,Poixe AI,relay,Standard,gemini,2.4,12,0.12,0.06664,1.776,20,100,185,2026-12-18T06:51:19.095Z
-gemini-4-neon,Gemini 4 Neon,google,packyapi,PackyAPI,relay,Standard,gemini,0.357514,1.78757,,,0.5363,88,100,55,2026-12-18T06:51:17.456Z
-gemini-4-neon,Gemini 4 Neon,google,ohmygpt,OhMyGPT,relay,Standard,gemini,2.7,13.5,0.135,,1.998,10,100,140,2026-12-18T06:51:17.902Z
-gemini-4-neon,Gemini 4 Neon,google,closeai,CloseAI,relay,Standard,gemini,4.5,22.5,0.225,0.12495,3.33,-50,100,67,2026-12-18T06:51:18.861Z
-gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,1.5,7.5,0.075,0.04165,1.11,50,100,33,2026-12-18T06:50:53.073Z
-gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Standard,gemini,3,15,0.15,0.0833,2.22,0,100,33,2026-12-18T06:50:53.073Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,neko-api,Neko API,relay,Standard,gemini,0.111723,0.558616,0.005586,0.111723,0.0827,93,100,23,2026-12-18T06:51:13.667Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,codeproxy,CodeProxy,relay,Standard,gemini,0.134068,0.595857,0.004171,0.007448,0.0897,91,99.9,56,2026-12-18T06:51:17.294Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,poixe,Poixe AI,relay,Standard,gemini,1.2,6,0.06,,0.888,20,100,185,2026-12-18T06:51:19.097Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,packyapi,PackyAPI,relay,Standard,gemini,0.178757,0.893785,,,0.2681,88,100,55,2026-12-18T06:51:17.467Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,ohmygpt,OhMyGPT,relay,Standard,gemini,1.35,6.75,0.0675,,0.999,10,100,140,2026-12-18T06:51:17.899Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,closeai,CloseAI,relay,Standard,gemini,2.25,11.25,0.1125,,1.665,-50,100,67,2026-12-18T06:51:18.862Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,0.75,3.75,0.0375,,0.555,50,100,33,2026-12-18T06:50:53.073Z
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Standard,gemini,1.5,7.5,0.075,,1.11,0,100,33,2026-12-18T06:50:53.073Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,neko-api,Neko API,relay,Standard,openai_chat,0.037241,0.148964,0.000745,,0.0229,88,100,23,2026-12-18T06:51:13.664Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.067034,0.178757,0.00149,0.067034,0.0325,78,99.9,56,2026-12-18T06:51:17.277Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,poixe,Poixe AI,relay,Standard,openai_chat,0.24,0.96,0.0048,,0.1478,20,100,185,2026-12-18T06:51:19.084Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.0525,0.21,0.001052,,0.0323,83,100,140,2026-12-18T06:51:17.896Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,coderelay,CodeRelay,relay,Standard,openai_chat,0.044689,0.178757,,,0.0626,85,100,127,2026-12-18T06:51:15.262Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,closeai,CloseAI,relay,Standard,openai_chat,0.45,1.8,0.009,,0.2772,-50,100,67,2026-12-18T06:51:18.869Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,packyapi,PackyAPI,relay,Standard,openai_chat,0.148964,0.595857,,,0.2085,50,100,55,2026-12-18T06:51:17.444Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.15,0.6,0.003,,0.0924,50,99.9,161,2026-12-18T06:50:53.073Z
-deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,0.3,1.2,0.006,,0.1848,0,99.9,161,2026-12-18T06:50:53.073Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,codeproxy,CodeProxy,relay,Standard,openai_chat,0.297928,0.670339,0.007448,0.007448,0.1326,77,99.9,56,2026-12-18T06:51:17.279Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,poixe,Poixe AI,relay,Standard,openai_chat,1.056,3.168,0.0352,,0.5562,20,100,185,2026-12-18T06:51:19.087Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,coderelay,CodeRelay,relay,Standard,openai_chat,0.201102,0.603305,,,0.2614,85,100,127,2026-12-18T06:51:15.266Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.54,1.62,0.018,,0.2844,59,100,140,2026-12-18T06:51:17.894Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,closeai,CloseAI,relay,Standard,openai_chat,1.98,5.94,0.066,,1.0428,-50,100,67,2026-12-18T06:51:18.868Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,packyapi,PackyAPI,relay,Standard,openai_chat,0.670339,2.011016,,,0.8714,49,100,55,2026-12-18T06:51:17.469Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.66,1.98,0.022,,0.3476,50,99.9,161,2026-12-18T06:50:53.073Z
-deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,1.32,3.96,0.044,,0.6952,0,99.9,161,2026-12-18T06:50:53.073Z
-grok-4-7,Grok 4.7,grok,neko-api,Neko API,relay,Standard,openai_chat,0.032772,0.098316,0.008193,,0.0229,98,100,23,2026-12-18T06:51:13.655Z
-grok-4-7,Grok 4.7,grok,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.446892,1.489642,0.074482,0.148964,0.2979,78,99.9,56,2026-12-18T06:51:17.283Z
-grok-4-7,Grok 4.7,grok,poixe,Poixe AI,relay,Standard,openai_chat,1.6,4.8,0.4,,1.12,20,100,185,2026-12-18T06:51:19.098Z
-grok-4-7,Grok 4.7,grok,coderelay,CodeRelay,relay,Standard,openai_chat,0.089378,0.268135,,,0.1162,96,100,127,2026-12-18T06:51:15.268Z
-grok-4-7,Grok 4.7,grok,packyapi,PackyAPI,relay,Standard,openai_chat,0.744821,2.234462,,,0.9683,63,100,55,2026-12-18T06:51:17.465Z
-grok-4-7,Grok 4.7,grok,ohmygpt,OhMyGPT,relay,Standard,openai_chat,2.2,6.6,0.55,,1.54,-10,100,140,2026-12-18T06:51:17.911Z
-grok-4-7,Grok 4.7,grok,xai-direct,xAI Grok Official API,official,Standard,openai_chat,2,6,0.5,,1.4,0,99.9,68,2026-12-18T06:50:53.073Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.715315,3.576575,0.035766,0.894144,0.5293,82,99.9,23,2026-12-19T06:23:39.904Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,starlink-ai,StarLink AI,relay,Standard,anthropic_messages,0.476877,2.384383,0.023844,0.596096,0.3529,88,100,12,2026-12-19T06:23:47.377Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,codebot,CodeBot,relay,Standard,anthropic_messages,0.953753,4.768767,0.047688,1.192192,0.7058,76,100,2,2026-12-19T06:23:47.469Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.894144,4.470719,0.149024,1.11768,0.7451,78,99.9,58,2026-12-19T06:23:41.426Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,hubcore,HubCore,relay,Standard,anthropic_messages,0.524564,2.622822,0.026228,0.655705,0.3882,87,100,71,2026-12-19T06:23:48.656Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,relaycore,RelayCore,relay,Standard,anthropic_messages,0.333814,1.669068,0.016691,0.417267,0.247,92,100,180,2026-12-19T06:23:50.054Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,wukong-api,Wukong API,relay,Standard,anthropic_messages,0.298048,1.49024,,,0.4471,93,100,3,2026-12-19T06:23:47.820Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,dragon3api,DragonAPI,relay,Standard,anthropic_messages,0.655705,3.278527,,,0.9836,84,100,5,2026-12-19T06:23:48.711Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,3.2,16,0.16,4,2.368,20,100,189,2026-12-19T06:23:45.062Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,qunaapi,QunaAPI,relay,Standard,anthropic_messages,0.834534,4.172671,,,1.2518,79,100,28,2026-12-19T06:23:47.927Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.888183,4.440914,,,1.3323,78,100,126,2026-12-19T06:23:40.269Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,nanogpt,NanoGPT,relay,Standard,anthropic_messages,4,20,0.2,5,2.96,0,100,243,2026-12-19T06:23:46.624Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,poloapi,PoloAPI,relay,Standard,anthropic_messages,1.072973,5.364863,,,1.6095,73,100,63,2026-12-19T06:23:44.226Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,1.49024,7.451198,,,2.2354,63,100,49,2026-12-19T06:23:41.594Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,4.4,22,0.22,5.5,3.256,-10,100,142,2026-12-19T06:23:42.765Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,6,30,0.3,7.5,4.44,-50,100,68,2026-12-19T06:23:44.236Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,6,30,,,9,-50,100,111,2026-12-19T06:23:43.563Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,2,10,0.1,2.5,1.48,50,99.9,75,2026-12-19T06:23:34.730Z
+claude-opus-5-5,Claude Opus 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,4,20,0.2,5,2.96,0,99.9,75,2026-12-19T06:23:34.730Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,1.43063,7.15315,0.035766,1.788288,1.0301,82,99.9,23,2026-12-19T06:23:39.901Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,starlink-ai,StarLink AI,relay,Standard,anthropic_messages,0.953753,4.768767,0.023844,1.192192,0.6867,88,100,12,2026-12-19T06:23:47.375Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,1.341216,7.451198,0.05961,1.788288,1.0611,83,99.9,58,2026-12-19T06:23:41.436Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,codebot,CodeBot,relay,Standard,anthropic_messages,1.907507,9.537534,0.047688,2.384383,1.3734,76,100,2,2026-12-19T06:23:47.466Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,hubcore,HubCore,relay,Standard,anthropic_messages,1.049129,5.245644,0.026228,1.311411,0.7554,87,100,71,2026-12-19T06:23:48.655Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,relaycore,RelayCore,relay,Standard,anthropic_messages,0.953753,4.768767,0.023844,1.192192,0.6867,88,100,180,2026-12-19T06:23:50.057Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,dragon3api,DragonAPI,relay,Standard,anthropic_messages,1.311411,6.557055,,,1.9671,84,100,5,2026-12-19T06:23:48.724Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,6.4,32,0.16,8,4.608,20,100,189,2026-12-19T06:23:45.065Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,wukong-api,Wukong API,relay,Standard,anthropic_messages,1.549849,7.749246,,,2.3248,81,100,3,2026-12-19T06:23:47.830Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,qunaapi,QunaAPI,relay,Standard,anthropic_messages,1.669068,8.345342,,,2.5036,79,100,28,2026-12-19T06:23:47.931Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,1.776366,8.881828,,,2.6645,78,100,126,2026-12-19T06:23:40.278Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,nanogpt,NanoGPT,relay,Standard,anthropic_messages,8,40,0.2,10,5.76,0,100,243,2026-12-19T06:23:46.625Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,2.980479,14.902397,,,4.4707,63,100,49,2026-12-19T06:23:41.614Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,8.8,44,0.22,11,6.336,-10,100,142,2026-12-19T06:23:42.753Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,12,60,0.3,15,8.64,-50,100,68,2026-12-19T06:23:44.238Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,api2d,API2D,relay,Standard,anthropic_messages,12,60,,,18,-50,100,111,2026-12-19T06:23:43.559Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,4,20,0.1,5,2.88,50,99.9,75,2026-12-19T06:23:34.730Z
+claude-fable-5-2,Claude Fable 5.2,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,8,40,0.2,10,5.76,0,99.9,75,2026-12-19T06:23:34.730Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.357658,1.788288,0.017883,0.447072,0.2647,82,99.9,23,2026-12-19T06:23:39.906Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,starlink-ai,StarLink AI,relay,Standard,anthropic_messages,0.238438,1.192192,0.023844,0.298048,0.186,88,100,12,2026-12-19T06:23:47.379Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,codebot,CodeBot,relay,Standard,anthropic_messages,0.476877,2.384383,0.023844,0.596096,0.3529,76,100,2,2026-12-19T06:23:47.470Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,hubcore,HubCore,relay,Standard,anthropic_messages,0.262282,1.311411,0.013114,0.327853,0.1941,87,100,71,2026-12-19T06:23:48.658Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.596096,2.980479,0.149024,0.573742,0.5365,70,99.9,58,2026-12-19T06:23:41.431Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,relaycore,RelayCore,relay,Standard,anthropic_messages,0.166907,0.834534,0.008345,0.208634,0.1235,92,100,180,2026-12-19T06:23:50.055Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,wukong-api,Wukong API,relay,Standard,anthropic_messages,0.149024,0.74512,,,0.2235,93,100,3,2026-12-19T06:23:47.824Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,dragon3api,DragonAPI,relay,Standard,anthropic_messages,0.327853,1.639264,,,0.4918,84,100,5,2026-12-19T06:23:48.736Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,1.6,8,0.08,2,1.184,20,100,189,2026-12-19T06:23:45.064Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,qunaapi,QunaAPI,relay,Standard,anthropic_messages,0.417267,2.086336,,,0.6259,79,100,28,2026-12-19T06:23:47.937Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.444091,2.220457,,,0.6661,78,100,126,2026-12-19T06:23:40.266Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,nanogpt,NanoGPT,relay,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,100,243,2026-12-19T06:23:46.592Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,poloapi,PoloAPI,relay,Standard,anthropic_messages,0.536486,2.682431,,,0.8047,73,100,63,2026-12-19T06:23:44.210Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,0.74512,3.725599,,,1.1177,63,100,49,2026-12-19T06:23:41.591Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,2.2,11,0.11,2.75,1.628,-10,100,142,2026-12-19T06:23:42.768Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,3,15,0.15,3.75,2.22,-50,100,68,2026-12-19T06:23:44.239Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,3,15,,,4.5,-50,100,111,2026-12-19T06:23:43.561Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,1,5,0.05,1.25,0.74,50,99.9,75,2026-12-19T06:23:34.730Z
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,2,10,0.1,2.5,1.48,0,99.9,75,2026-12-19T06:23:34.730Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,neko-api,Neko API,relay,Standard,anthropic_messages,0.017883,0.089414,0.001788,0.022354,0.0139,82,99.9,23,2026-12-19T06:23:39.902Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,codebot,CodeBot,relay,Standard,anthropic_messages,0.023844,0.119219,0.002384,0.029805,0.0186,76,100,2,2026-12-19T06:23:47.467Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,hubcore,HubCore,relay,Standard,anthropic_messages,0.013412,0.067061,0.001341,0.016765,0.0105,87,100,71,2026-12-19T06:23:48.659Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,relaycore,RelayCore,relay,Standard,anthropic_messages,0.008345,0.041727,0.000835,0.010432,0.0065,92,100,180,2026-12-19T06:23:50.052Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,wukong-api,Wukong API,relay,Standard,anthropic_messages,0.007451,0.037256,,,0.0112,93,100,3,2026-12-19T06:23:47.817Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,dragon3api,DragonAPI,relay,Standard,anthropic_messages,0.016393,0.081963,,,0.0246,84,100,5,2026-12-19T06:23:48.728Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,poixe,Poixe AI,relay,Standard,anthropic_messages,0.08,0.4,0.008,0.1,0.0624,20,100,189,2026-12-19T06:23:45.061Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,qunaapi,QunaAPI,relay,Standard,anthropic_messages,0.020863,0.104317,,,0.0313,79,100,28,2026-12-19T06:23:47.928Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.119219,0.596096,0.007451,0.029805,0.0894,-19,99.9,58,2026-12-19T06:23:41.433Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,coderelay,CodeRelay,relay,Standard,anthropic_messages,0.022205,0.111023,,,0.0333,78,100,126,2026-12-19T06:23:40.273Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,nanogpt,NanoGPT,relay,Standard,anthropic_messages,0.1,0.5,0.01,0.125,0.078,0,100,243,2026-12-19T06:23:46.613Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,packyapi,PackyAPI,relay,Standard,anthropic_messages,0.037256,0.18628,,,0.0559,63,100,49,2026-12-19T06:23:41.600Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,ohmygpt,OhMyGPT,relay,Standard,anthropic_messages,0.11,0.55,0.011,0.1375,0.0858,-10,100,142,2026-12-19T06:23:42.761Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,closeai,CloseAI,relay,Standard,anthropic_messages,0.15,0.75,0.015,0.1875,0.117,-50,100,68,2026-12-19T06:23:44.241Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,api2d,API2D,relay,Standard,anthropic_messages,0.15,0.75,,,0.225,-50,100,111,2026-12-19T06:23:43.568Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Batch API (-50%),anthropic_messages,0.05,0.25,0.005,0.0625,0.039,50,99.9,75,2026-12-19T06:23:34.730Z
+claude-haiku-5-5,Claude Haiku 5.5,anthropic,anthropic-direct,Anthropic Official API,official,Standard,anthropic_messages,0.1,0.5,0.01,0.125,0.078,0,99.9,75,2026-12-19T06:23:34.730Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,neko-api,Neko API,relay,Standard,openai_chat,0.143063,0.715315,0.007153,0.178829,0.1059,98,99.9,23,2026-12-19T06:23:39.892Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,codebot,CodeBot,relay,Standard,openai_chat,0.131141,0.655705,0.006557,0.163926,0.097,98,100,2,2026-12-19T06:23:47.459Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.321892,1.74358,0.021459,,0.2559,96,100,12,2026-12-19T06:23:47.371Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.74512,2.682431,0.037256,0.894144,0.4471,91,99.9,58,2026-12-19T06:23:41.445Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,hubcore,HubCore,relay,Standard,openai_chat,0.095375,0.476877,0.004769,0.119219,0.0706,99,100,71,2026-12-19T06:23:48.675Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,relaycore,RelayCore,relay,Standard,openai_chat,0.095375,0.476877,0.004769,0.119219,0.0706,99,100,180,2026-12-19T06:23:50.032Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,qunaapi,QunaAPI,relay,Standard,openai_chat,0.095375,0.476877,,,0.1431,99,100,28,2026-12-19T06:23:47.932Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,wukong-api,Wukong API,relay,Standard,openai_chat,0.178829,0.894144,,,0.2682,98,100,3,2026-12-19T06:23:47.834Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,dragon3api,DragonAPI,relay,Standard,openai_chat,0.119219,0.596096,,,0.1788,99,100,5,2026-12-19T06:23:48.713Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,poixe,Poixe AI,relay,Standard,openai_chat,6.4,32,0.32,8,4.736,20,100,189,2026-12-19T06:23:45.057Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25036,1.251801,,,0.3755,97,100,126,2026-12-19T06:23:40.279Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.596096,2.980479,,,0.8941,93,100,49,2026-12-19T06:23:41.618Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,nanogpt,NanoGPT,relay,Standard,openai_chat,8,40,0.4,10,5.92,0,100,243,2026-12-19T06:23:46.597Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,7.2,36,0.36,9,5.328,10,100,142,2026-12-19T06:23:42.789Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,closeai,CloseAI,relay,Standard,openai_chat,12,60,0.6,15,8.88,-50,100,68,2026-12-19T06:23:44.243Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,api2d,API2D,relay,Standard,openai_chat,12,60,,,18,-50,100,111,2026-12-19T06:23:43.553Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-3-astra,GPT-6.3 Astra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,8,40,0.4,10,5.92,0,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,neko-api,Neko API,relay,Standard,openai_chat,0.035766,0.178829,0.001788,,0.0265,98,99.9,23,2026-12-19T06:23:39.891Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,codebot,CodeBot,relay,Standard,openai_chat,0.032785,0.163926,0.001639,0.040982,0.0243,98,100,2,2026-12-19T06:23:47.457Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.053649,0.536486,0.016095,,0.0773,97,100,12,2026-12-19T06:23:47.369Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.298048,0.74512,0.010432,0.238438,0.1425,85,99.9,58,2026-12-19T06:23:41.441Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,hubcore,HubCore,relay,Standard,openai_chat,0.023844,0.119219,0.001192,0.029805,0.0176,99,100,71,2026-12-19T06:23:48.674Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,relaycore,RelayCore,relay,Standard,openai_chat,0.023844,0.119219,0.001192,0.029805,0.0176,99,100,180,2026-12-19T06:23:50.031Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,qunaapi,QunaAPI,relay,Standard,openai_chat,0.032785,0.163926,,,0.0492,98,100,28,2026-12-19T06:23:47.920Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,wukong-api,Wukong API,relay,Standard,openai_chat,0.044707,0.223536,,,0.0671,98,100,3,2026-12-19T06:23:47.823Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,dragon3api,DragonAPI,relay,Standard,openai_chat,0.029805,0.149024,,,0.0447,99,100,5,2026-12-19T06:23:48.719Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,poixe,Poixe AI,relay,Standard,openai_chat,1.6,8,0.08,2,1.184,20,100,189,2026-12-19T06:23:45.052Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25036,1.251801,,,0.3755,87,100,126,2026-12-19T06:23:40.274Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.149024,0.74512,,,0.2235,93,100,49,2026-12-19T06:23:41.616Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,nanogpt,NanoGPT,relay,Standard,openai_chat,2,10,0.1,2.5,1.48,0,100,243,2026-12-19T06:23:46.600Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,1.8,9,0.09,2.25,1.332,10,100,142,2026-12-19T06:23:42.788Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,closeai,CloseAI,relay,Standard,openai_chat,3,15,0.15,3.75,2.22,-50,100,68,2026-12-19T06:23:44.250Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,api2d,API2D,relay,Standard,openai_chat,3,15,,,4.5,-50,100,111,2026-12-19T06:23:43.557Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,1,5,0.05,1.25,0.74,50,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-2-sol,GPT-6.2 Sol,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,2,10,0.1,2.5,1.48,0,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,neko-api,Neko API,relay,Standard,openai_chat,0.143063,0.715315,0.007153,,0.1059,98,99.9,23,2026-12-19T06:23:39.889Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,codebot,CodeBot,relay,Standard,openai_chat,0.131141,0.655705,0.006557,0.163926,0.097,98,100,2,2026-12-19T06:23:47.451Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.321892,1.74358,0.021459,,0.2559,96,100,12,2026-12-19T06:23:47.367Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.74512,2.831455,0.044707,0.923949,0.4679,91,99.9,58,2026-12-19T06:23:41.442Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,hubcore,HubCore,relay,Standard,openai_chat,0.095375,0.476877,0.004769,0.119219,0.0706,99,100,71,2026-12-19T06:23:48.673Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,relaycore,RelayCore,relay,Standard,openai_chat,0.095375,0.476877,0.004769,0.119219,0.0706,99,100,180,2026-12-19T06:23:50.030Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,qunaapi,QunaAPI,relay,Standard,openai_chat,0.131141,0.655705,,,0.1967,98,100,28,2026-12-19T06:23:47.923Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,wukong-api,Wukong API,relay,Standard,openai_chat,0.178829,0.894144,,,0.2682,98,100,3,2026-12-19T06:23:47.832Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,dragon3api,DragonAPI,relay,Standard,openai_chat,0.119219,0.596096,,,0.1788,99,100,5,2026-12-19T06:23:48.718Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,poixe,Poixe AI,relay,Standard,openai_chat,6.4,32,0.32,8,4.736,20,100,189,2026-12-19T06:23:45.054Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,coderelay,CodeRelay,relay,Standard,openai_chat,0.25036,1.251801,,,0.3755,97,100,126,2026-12-19T06:23:40.268Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.596096,2.980479,,,0.8941,93,100,49,2026-12-19T06:23:41.590Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,nanogpt,NanoGPT,relay,Standard,openai_chat,8,40,0.4,10,5.92,0,100,243,2026-12-19T06:23:46.598Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,7.2,36,0.36,9,5.328,10,100,142,2026-12-19T06:23:42.786Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,closeai,CloseAI,relay,Standard,openai_chat,12,60,0.6,15,8.88,-50,100,68,2026-12-19T06:23:44.252Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,api2d,API2D,relay,Standard,openai_chat,12,60,,,18,-50,100,111,2026-12-19T06:23:43.555Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,4,20,0.2,5,2.96,50,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-2-astra,GPT-6.2 Astra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,8,40,0.4,10,5.92,0,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.053649,0.268243,0.008047,0.03353,0.044,95,100,12,2026-12-19T06:23:47.366Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,codeproxy,CodeProxy,relay,Standard,openai_chat,0.052158,0.044707,0.014902,0.18628,0.0268,95,99.9,58,2026-12-19T06:23:41.435Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,hubcore,HubCore,relay,Standard,openai_chat,0.011922,0.05961,0.000596,0.014902,0.0088,99,100,71,2026-12-19T06:23:48.671Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,relaycore,RelayCore,relay,Standard,openai_chat,0.011922,0.05961,0.000596,0.014902,0.0088,99,100,180,2026-12-19T06:23:50.027Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,wukong-api,Wukong API,relay,Standard,openai_chat,0.022354,0.111768,,,0.0335,98,100,3,2026-12-19T06:23:47.822Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,qunaapi,QunaAPI,relay,Standard,openai_chat,0.022354,0.111768,,,0.0335,98,100,28,2026-12-19T06:23:47.924Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,dragon3api,DragonAPI,relay,Standard,openai_chat,0.034276,0.171378,,,0.0514,97,100,5,2026-12-19T06:23:48.722Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,poixe,Poixe AI,relay,Standard,openai_chat,0.8,4,0.04,1,0.592,20,100,189,2026-12-19T06:23:45.055Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,packyapi,PackyAPI,relay,Standard,openai_chat,0.074512,0.37256,,,0.1118,93,100,49,2026-12-19T06:23:41.611Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,nanogpt,NanoGPT,relay,Standard,openai_chat,1,5,0.05,1.25,0.74,0,100,243,2026-12-19T06:23:46.595Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,poloapi,PoloAPI,relay,Standard,openai_chat,0.238438,1.192192,,,0.3577,76,100,63,2026-12-19T06:23:44.229Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.9,4.5,0.045,1.125,0.666,10,100,142,2026-12-19T06:23:42.785Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,closeai,CloseAI,relay,Standard,openai_chat,1.5,7.5,0.075,1.875,1.11,-50,100,68,2026-12-19T06:23:44.253Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.5,2.5,0.025,0.625,0.37,50,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-1-terra,GPT-6.1 Terra,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,1,5,0.05,1.25,0.74,0,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-luna,GPT-6 Luna,openai,neko-api,Neko API,relay,Standard,openai_chat,0.003726,0.018628,0.000373,0.004657,0.0029,96,99.9,23,2026-12-19T06:23:39.896Z
+gpt-6-luna,GPT-6 Luna,openai,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.013412,0.067061,0.002682,,0.0115,87,100,12,2026-12-19T06:23:47.364Z
+gpt-6-luna,GPT-6 Luna,openai,poixe,Poixe AI,relay,Standard,openai_chat,0.08,0.4,0.008,0.1,0.0624,20,100,189,2026-12-19T06:23:45.051Z
+gpt-6-luna,GPT-6 Luna,openai,dragon3api,DragonAPI,relay,Standard,openai_chat,0.029805,0.149024,,,0.0447,70,100,5,2026-12-19T06:23:48.737Z
+gpt-6-luna,GPT-6 Luna,openai,nanogpt,NanoGPT,relay,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,100,243,2026-12-19T06:23:46.594Z
+gpt-6-luna,GPT-6 Luna,openai,wukong-api,Wukong API,relay,Standard,openai_chat,0.044707,0.223536,,,0.0671,55,100,3,2026-12-19T06:23:47.836Z
+gpt-6-luna,GPT-6 Luna,openai,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.09,0.45,0.009,0.1125,0.0702,10,100,142,2026-12-19T06:23:42.783Z
+gpt-6-luna,GPT-6 Luna,openai,closeai,CloseAI,relay,Standard,openai_chat,0.15,0.75,0.015,0.1875,0.117,-50,100,68,2026-12-19T06:23:44.244Z
+gpt-6-luna,GPT-6 Luna,openai,api2d,API2D,relay,Standard,openai_chat,0.15,0.75,,,0.225,-50,100,111,2026-12-19T06:23:43.558Z
+gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Batch API (-50%),openai_chat,0.05,0.25,0.005,0.0625,0.039,50,99.9,77,2026-12-19T06:23:34.730Z
+gpt-6-luna,GPT-6 Luna,openai,openai-direct,OpenAI Official API,official,Standard,openai_chat,0.1,0.5,0.01,0.125,0.078,0,99.9,77,2026-12-19T06:23:34.730Z
+gemini-4-carbon,Gemini 4 Carbon,google,codebot,CodeBot,relay,Standard,gemini,0.447072,2.23536,0.022354,0.447072,0.3308,89,100,2,2026-12-19T06:23:47.461Z
+gemini-4-carbon,Gemini 4 Carbon,google,codeproxy,CodeProxy,relay,Standard,gemini,0.521584,2.682431,0.026824,0.521584,0.394,87,99.9,58,2026-12-19T06:23:41.438Z
+gemini-4-carbon,Gemini 4 Carbon,google,hubcore,HubCore,relay,Standard,gemini,0.327853,1.639264,0.016393,,0.2426,92,100,71,2026-12-19T06:23:48.665Z
+gemini-4-carbon,Gemini 4 Carbon,google,relaycore,RelayCore,relay,Standard,gemini,0.327853,1.639264,0.016393,0.327853,0.2426,92,100,180,2026-12-19T06:23:50.048Z
+gemini-4-carbon,Gemini 4 Carbon,google,wukong-api,Wukong API,relay,Standard,gemini,0.298048,1.49024,,,0.4471,93,100,3,2026-12-19T06:23:47.819Z
+gemini-4-carbon,Gemini 4 Carbon,google,qunaapi,QunaAPI,relay,Standard,gemini,0.381501,1.907507,,,0.5723,90,100,28,2026-12-19T06:23:47.934Z
+gemini-4-carbon,Gemini 4 Carbon,google,dragon3api,DragonAPI,relay,Standard,gemini,0.596096,2.980479,,,0.8941,85,100,5,2026-12-19T06:23:48.727Z
+gemini-4-carbon,Gemini 4 Carbon,google,packyapi,PackyAPI,relay,Standard,gemini,0.476877,2.384383,,,0.7153,88,100,49,2026-12-19T06:23:41.607Z
+gemini-4-carbon,Gemini 4 Carbon,google,ohmygpt,OhMyGPT,relay,Standard,gemini,1.8,9,0.09,,1.332,55,100,142,2026-12-19T06:23:42.772Z
+gemini-4-carbon,Gemini 4 Carbon,google,poloapi,PoloAPI,relay,Standard,gemini,0.596096,2.980479,,,0.8941,85,100,63,2026-12-19T06:23:44.221Z
+gemini-4-carbon,Gemini 4 Carbon,google,nanogpt,NanoGPT,relay,Standard,gemini,4,20,0.2,,2.96,0,100,243,2026-12-19T06:23:46.607Z
+gemini-4-carbon,Gemini 4 Carbon,google,closeai,CloseAI,relay,Standard,gemini,6,30,0.3,0.5625,4.44,-50,100,68,2026-12-19T06:23:44.246Z
+gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,2,10,0.1,0.1875,1.48,50,100,34,2026-12-19T06:23:34.730Z
+gemini-4-carbon,Gemini 4 Carbon,google,google-direct,Google Gemini Official API,official,Standard,gemini,4,20,0.2,0.375,2.96,0,100,34,2026-12-19T06:23:34.730Z
+gemini-4-neon,Gemini 4 Neon,google,neko-api,Neko API,relay,Standard,gemini,0.223536,1.11768,0.011177,0.223536,0.1654,93,99.9,23,2026-12-19T06:23:39.899Z
+gemini-4-neon,Gemini 4 Neon,google,codebot,CodeBot,relay,Standard,gemini,0.335304,1.67652,0.016765,0.335304,0.2481,89,100,2,2026-12-19T06:23:47.464Z
+gemini-4-neon,Gemini 4 Neon,google,codeproxy,CodeProxy,relay,Standard,gemini,0.31295,1.49024,0.019373,0.31295,0.2271,90,99.9,58,2026-12-19T06:23:41.444Z
+gemini-4-neon,Gemini 4 Neon,google,hubcore,HubCore,relay,Standard,gemini,0.24589,1.229448,0.012294,,0.182,92,100,71,2026-12-19T06:23:48.666Z
+gemini-4-neon,Gemini 4 Neon,google,relaycore,RelayCore,relay,Standard,gemini,0.24589,1.229448,0.012294,0.24589,0.182,92,100,180,2026-12-19T06:23:50.049Z
+gemini-4-neon,Gemini 4 Neon,google,wukong-api,Wukong API,relay,Standard,gemini,0.223536,1.11768,,,0.3353,93,100,3,2026-12-19T06:23:47.833Z
+gemini-4-neon,Gemini 4 Neon,google,qunaapi,QunaAPI,relay,Standard,gemini,0.286126,1.43063,,,0.4292,90,100,28,2026-12-19T06:23:47.922Z
+gemini-4-neon,Gemini 4 Neon,google,dragon3api,DragonAPI,relay,Standard,gemini,0.156475,0.782376,,,0.2347,95,100,5,2026-12-19T06:23:48.721Z
+gemini-4-neon,Gemini 4 Neon,google,poixe,Poixe AI,relay,Standard,gemini,2.4,12,0.12,0.06664,1.776,20,100,189,2026-12-19T06:23:45.067Z
+gemini-4-neon,Gemini 4 Neon,google,packyapi,PackyAPI,relay,Standard,gemini,0.357658,1.788288,,,0.5365,88,100,49,2026-12-19T06:23:41.588Z
+gemini-4-neon,Gemini 4 Neon,google,nanogpt,NanoGPT,relay,Standard,gemini,3,15,0.15,,2.22,0,100,243,2026-12-19T06:23:46.604Z
+gemini-4-neon,Gemini 4 Neon,google,ohmygpt,OhMyGPT,relay,Standard,gemini,2.7,13.5,0.135,,1.998,10,100,142,2026-12-19T06:23:42.777Z
+gemini-4-neon,Gemini 4 Neon,google,closeai,CloseAI,relay,Standard,gemini,4.5,22.5,0.225,0.12495,3.33,-50,100,68,2026-12-19T06:23:44.248Z
+gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,1.5,7.5,0.075,0.04165,1.11,50,100,34,2026-12-19T06:23:34.730Z
+gemini-4-neon,Gemini 4 Neon,google,google-direct,Google Gemini Official API,official,Standard,gemini,3,15,0.15,0.0833,2.22,0,100,34,2026-12-19T06:23:34.730Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,neko-api,Neko API,relay,Standard,gemini,0.111768,0.55884,0.005588,0.111768,0.0827,93,99.9,23,2026-12-19T06:23:39.897Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,codebot,CodeBot,relay,Standard,gemini,0.167652,0.83826,0.008383,0.167652,0.1241,89,100,2,2026-12-19T06:23:47.463Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,codeproxy,CodeProxy,relay,Standard,gemini,0.298048,1.043168,0.010432,0.298048,0.1723,80,99.9,58,2026-12-19T06:23:41.440Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,hubcore,HubCore,relay,Standard,gemini,0.055884,0.27942,0.002794,0.055884,0.0414,96,100,71,2026-12-19T06:23:48.663Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,relaycore,RelayCore,relay,Standard,gemini,0.055884,0.27942,0.002794,0.055884,0.0414,96,100,180,2026-12-19T06:23:50.042Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,wukong-api,Wukong API,relay,Standard,gemini,0.111768,0.55884,,,0.1677,93,100,3,2026-12-19T06:23:47.829Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,qunaapi,QunaAPI,relay,Standard,gemini,0.143063,0.715315,,,0.2146,90,100,28,2026-12-19T06:23:47.935Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,dragon3api,DragonAPI,relay,Standard,gemini,0.078238,0.391188,,,0.1174,95,100,5,2026-12-19T06:23:48.734Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,poixe,Poixe AI,relay,Standard,gemini,1.2,6,0.06,,0.888,20,100,189,2026-12-19T06:23:45.068Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,packyapi,PackyAPI,relay,Standard,gemini,0.178829,0.894144,,,0.2682,88,100,49,2026-12-19T06:23:41.605Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,nanogpt,NanoGPT,relay,Standard,gemini,1.5,7.5,0.075,,1.11,0,100,243,2026-12-19T06:23:46.606Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,ohmygpt,OhMyGPT,relay,Standard,gemini,1.35,6.75,0.0675,,0.999,10,100,142,2026-12-19T06:23:42.774Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,closeai,CloseAI,relay,Standard,gemini,2.25,11.25,0.1125,,1.665,-50,100,68,2026-12-19T06:23:44.249Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Batch API (-50%),gemini,0.75,3.75,0.0375,,0.555,50,100,34,2026-12-19T06:23:34.730Z
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,google-direct,Google Gemini Official API,official,Standard,gemini,1.5,7.5,0.075,,1.11,0,100,34,2026-12-19T06:23:34.730Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,neko-api,Neko API,relay,Standard,openai_chat,0.037256,0.149024,0.000745,,0.0229,88,99.9,23,2026-12-19T06:23:39.894Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.067061,0.178829,0.00149,0.067061,0.0325,78,99.9,58,2026-12-19T06:23:41.420Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,hubcore,HubCore,relay,Standard,openai_chat,0.029805,0.119219,0.000596,,0.0184,90,100,71,2026-12-19T06:23:48.662Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.089414,0.357658,0.001788,,0.0551,70,100,12,2026-12-19T06:23:47.374Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,relaycore,RelayCore,relay,Standard,openai_chat,0.029805,0.119219,0.000596,,0.0184,90,100,180,2026-12-19T06:23:50.035Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,qunaapi,QunaAPI,relay,Standard,openai_chat,0.025334,0.101336,,,0.0355,92,100,28,2026-12-19T06:23:47.918Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,dragon3api,DragonAPI,relay,Standard,openai_chat,0.044707,0.178829,,,0.0626,85,100,5,2026-12-19T06:23:48.710Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,nanogpt,NanoGPT,relay,Standard,openai_chat,0.15,0.6,0.003,,0.0924,50,100,243,2026-12-19T06:23:46.620Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,poixe,Poixe AI,relay,Standard,openai_chat,0.24,0.96,0.0048,,0.1478,20,100,189,2026-12-19T06:23:45.058Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.0525,0.21,0.001052,,0.0323,83,100,142,2026-12-19T06:23:42.771Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,coderelay,CodeRelay,relay,Standard,openai_chat,0.044707,0.178829,,,0.0626,85,100,126,2026-12-19T06:23:40.276Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,novita-ai,Novita AI,relay,Standard,openai_chat,0.3,1.2,0.006,,0.1848,0,100,55,2026-12-19T06:23:46.926Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,wukong-api,Wukong API,relay,Standard,openai_chat,0.149024,0.596096,,,0.2086,50,100,3,2026-12-19T06:23:47.816Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,closeai,CloseAI,relay,Standard,openai_chat,0.45,1.8,0.009,,0.2772,-50,100,68,2026-12-19T06:23:44.255Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,packyapi,PackyAPI,relay,Standard,openai_chat,0.149024,0.596096,,,0.2086,50,100,49,2026-12-19T06:23:41.620Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.15,0.6,0.003,,0.0924,50,100,160,2026-12-19T06:23:34.730Z
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,0.3,1.2,0.006,,0.1848,0,100,160,2026-12-19T06:23:34.730Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,codeproxy,CodeProxy,relay,Standard,openai_chat,0.298048,0.670608,0.007451,0.007451,0.1326,77,99.9,58,2026-12-19T06:23:41.424Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,hubcore,HubCore,relay,Standard,openai_chat,0.134122,0.402365,0.004471,,0.0706,90,100,71,2026-12-19T06:23:48.661Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,starlink-ai,StarLink AI,relay,Standard,openai_chat,0.402365,1.207094,0.013412,,0.2119,70,100,12,2026-12-19T06:23:47.372Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,relaycore,RelayCore,relay,Standard,openai_chat,0.134122,0.402365,0.004471,,0.0706,90,100,180,2026-12-19T06:23:50.037Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,qunaapi,QunaAPI,relay,Standard,openai_chat,0.114003,0.34201,,,0.1482,91,100,28,2026-12-19T06:23:47.926Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,poixe,Poixe AI,relay,Standard,openai_chat,1.056,3.168,0.0352,,0.5562,20,100,189,2026-12-19T06:23:45.059Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,dragon3api,DragonAPI,relay,Standard,openai_chat,0.201182,0.603547,,,0.2615,85,100,5,2026-12-19T06:23:48.725Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,coderelay,CodeRelay,relay,Standard,openai_chat,0.201182,0.603547,,,0.2615,85,100,126,2026-12-19T06:23:40.271Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.54,1.62,0.018,,0.2844,59,100,142,2026-12-19T06:23:42.769Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,nanogpt,NanoGPT,relay,Standard,openai_chat,1.3,2.6,0.1,,0.6,2,100,243,2026-12-19T06:23:46.622Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,novita-ai,Novita AI,relay,Standard,openai_chat,1.6,3.2,0.135,,0.748,-21,100,55,2026-12-19T06:23:46.934Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,wukong-api,Wukong API,relay,Standard,openai_chat,0.670608,2.011824,,,0.8718,49,100,3,2026-12-19T06:23:47.826Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,closeai,CloseAI,relay,Standard,openai_chat,1.98,5.94,0.066,,1.0428,-50,100,68,2026-12-19T06:23:44.257Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,packyapi,PackyAPI,relay,Standard,openai_chat,0.670608,2.011824,,,0.8718,49,100,49,2026-12-19T06:23:41.593Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Off-Peak (-50%),openai_chat,0.66,1.98,0.022,,0.3476,50,100,160,2026-12-19T06:23:34.730Z
+deepseek-v4-pro,DeepSeek V4 Pro,deepseek,deepseek-direct,DeepSeek Official API,official,Standard,openai_chat,1.32,3.96,0.044,,0.6952,0,100,160,2026-12-19T06:23:34.730Z
+grok-4-7,Grok 4.7,grok,neko-api,Neko API,relay,Standard,openai_chat,0.032785,0.098356,0.008196,,0.0229,98,99.9,23,2026-12-19T06:23:39.885Z
+grok-4-7,Grok 4.7,grok,codeproxy,CodeProxy,relay,Standard,anthropic_messages,0.447072,1.49024,0.074512,0.149024,0.298,78,99.9,58,2026-12-19T06:23:41.427Z
+grok-4-7,Grok 4.7,grok,hubcore,HubCore,relay,Standard,openai_chat,0.044707,0.134122,0.011177,,0.0313,98,100,71,2026-12-19T06:23:48.667Z
+grok-4-7,Grok 4.7,grok,relaycore,RelayCore,relay,Standard,openai_chat,0.044707,0.134122,0.011177,,0.0313,98,100,180,2026-12-19T06:23:50.034Z
+grok-4-7,Grok 4.7,grok,wukong-api,Wukong API,relay,Standard,openai_chat,0.044707,0.134122,,,0.0581,98,100,3,2026-12-19T06:23:47.827Z
+grok-4-7,Grok 4.7,grok,dragon3api,DragonAPI,relay,Standard,openai_chat,0.05961,0.178829,,,0.0775,97,100,5,2026-12-19T06:23:48.733Z
+grok-4-7,Grok 4.7,grok,poixe,Poixe AI,relay,Standard,openai_chat,1.6,4.8,0.4,,1.12,20,100,189,2026-12-19T06:23:45.070Z
+grok-4-7,Grok 4.7,grok,coderelay,CodeRelay,relay,Standard,openai_chat,0.089414,0.268243,,,0.1162,96,100,126,2026-12-19T06:23:40.263Z
+grok-4-7,Grok 4.7,grok,nanogpt,NanoGPT,relay,Standard,openai_chat,2,6,0.5,,1.4,0,100,243,2026-12-19T06:23:46.609Z
+grok-4-7,Grok 4.7,grok,packyapi,PackyAPI,relay,Standard,openai_chat,0.74512,2.23536,,,0.9687,63,100,49,2026-12-19T06:23:41.613Z
+grok-4-7,Grok 4.7,grok,ohmygpt,OhMyGPT,relay,Standard,openai_chat,2.2,6.6,0.55,,1.54,-10,100,142,2026-12-19T06:23:42.796Z
+grok-4-7,Grok 4.7,grok,xai-direct,xAI Grok Official API,official,Standard,openai_chat,2,6,0.5,,1.4,0,99.9,63,2026-12-19T06:23:34.730Z
+glm-5-4,GLM-5.4,glm,hubcore,HubCore,relay,Standard,openai_chat,0.393423,1.376981,0.098356,,0.2951,72,100,71,2026-12-19T06:23:48.679Z
+glm-5-4,GLM-5.4,glm,relaycore,RelayCore,relay,Standard,openai_chat,0.393423,1.376981,0.098356,,0.2951,72,100,180,2026-12-19T06:23:50.046Z
+glm-5-4,GLM-5.4,glm,novita-ai,Novita AI,relay,Standard,openai_chat,1.4,4.4,0.26,,0.928,0,100,55,2026-12-19T06:23:46.927Z
+glm-5-4,GLM-5.4,glm,nanogpt,NanoGPT,relay,Standard,openai_chat,1.4,4.4,0.26,,0.928,0,100,243,2026-12-19T06:23:46.612Z
+glm-5-4,GLM-5.4,glm,ohmygpt,OhMyGPT,relay,Standard,openai_chat,1.08,3.78,0.27,,0.81,23,100,142,2026-12-19T06:23:42.800Z
+glm-5-4,GLM-5.4,glm,packyapi,PackyAPI,relay,Standard,openai_chat,1.192192,4.172671,,,1.6095,15,100,49,2026-12-19T06:23:41.608Z
+glm-5-4,GLM-5.4,glm,zhipu-direct,Zhipu GLM Official API,official,Standard,openai_chat,1.4,4.4,0.26,,0.928,0,100,74,2026-12-19T06:23:34.730Z
+glm-5-3,GLM-5.3,glm,hubcore,HubCore,relay,Standard,openai_chat,0.238438,0.834534,0.05961,,0.1788,83,100,71,2026-12-19T06:23:48.677Z
+glm-5-3,GLM-5.3,glm,codeproxy,CodeProxy,relay,Standard,openai_chat,0.409816,1.341216,0.089414,0.409816,0.2876,71,99.9,58,2026-12-19T06:23:41.429Z
+glm-5-3,GLM-5.3,glm,relaycore,RelayCore,relay,Standard,openai_chat,0.238438,0.834534,0.05961,,0.1788,83,100,180,2026-12-19T06:23:50.038Z
+glm-5-3,GLM-5.3,glm,qunaapi,QunaAPI,relay,Standard,openai_chat,0.101336,0.354677,,,0.1368,93,100,28,2026-12-19T06:23:47.930Z
+glm-5-3,GLM-5.3,glm,nanogpt,NanoGPT,relay,Standard,openai_chat,0.6,1.1,0.2,,0.39,57,100,243,2026-12-19T06:23:46.610Z
+glm-5-3,GLM-5.3,glm,dragon3api,DragonAPI,relay,Standard,openai_chat,0.178829,0.625901,,,0.2414,87,100,5,2026-12-19T06:23:48.714Z
+glm-5-3,GLM-5.3,glm,novita-ai,Novita AI,relay,Standard,openai_chat,1.4,4.4,0.26,,0.928,0,100,55,2026-12-19T06:23:46.932Z
+glm-5-3,GLM-5.3,glm,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.72,2.52,0.18,,0.54,49,100,142,2026-12-19T06:23:42.797Z
+glm-5-3,GLM-5.3,glm,packyapi,PackyAPI,relay,Standard,openai_chat,1.192192,4.172671,,,1.6095,15,100,49,2026-12-19T06:23:41.609Z
+glm-5-3,GLM-5.3,glm,poloapi,PoloAPI,relay,Standard,openai_chat,1.43063,5.007205,,,1.9314,-2,100,63,2026-12-19T06:23:44.232Z
+glm-5-3,GLM-5.3,glm,zhipu-direct,Zhipu GLM Official API,official,Standard,openai_chat,1.4,4.4,0.26,,0.928,0,100,74,2026-12-19T06:23:34.730Z
+glm-5-3-flash,GLM-5.3 Flash,glm,hubcore,HubCore,relay,Standard,openai_chat,0.023844,0.083453,0.010134,,0.0212,84,100,71,2026-12-19T06:23:48.678Z
+glm-5-3-flash,GLM-5.3 Flash,glm,relaycore,RelayCore,relay,Standard,openai_chat,0.023844,0.083453,0.006855,,0.0186,84,100,180,2026-12-19T06:23:50.040Z
+glm-5-3-flash,GLM-5.3 Flash,glm,qunaapi,QunaAPI,relay,Standard,openai_chat,0.010134,0.035468,,,0.0137,93,100,28,2026-12-19T06:23:47.938Z
+glm-5-3-flash,GLM-5.3 Flash,glm,dragon3api,DragonAPI,relay,Standard,openai_chat,0.017883,0.06259,,,0.0241,88,100,5,2026-12-19T06:23:48.716Z
+glm-5-3-flash,GLM-5.3 Flash,glm,nanogpt,NanoGPT,relay,Standard,openai_chat,0.1,0.3,0.025,,0.07,33,100,243,2026-12-19T06:23:46.590Z
+glm-5-3-flash,GLM-5.3 Flash,glm,novita-ai,Novita AI,relay,Standard,openai_chat,0.15,0.5,0.03,,0.104,0,100,55,2026-12-19T06:23:46.931Z
+glm-5-3-flash,GLM-5.3 Flash,glm,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.06,0.21,0.017252,,0.0468,60,100,142,2026-12-19T06:23:42.799Z
+glm-5-3-flash,GLM-5.3 Flash,glm,packyapi,PackyAPI,relay,Standard,openai_chat,0.119219,0.417267,,,0.1609,21,100,49,2026-12-19T06:23:41.586Z
+glm-5-3-flash,GLM-5.3 Flash,glm,poloapi,PoloAPI,relay,Standard,openai_chat,0.131141,0.458994,,,0.177,13,100,63,2026-12-19T06:23:44.224Z
+glm-5-3-flash,GLM-5.3 Flash,glm,zhipu-direct,Zhipu GLM Official API,official,Standard,openai_chat,0.15,0.5,0.03,,0.104,0,100,74,2026-12-19T06:23:34.730Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,hubcore,HubCore,relay,Standard,openai_chat,0.387462,2.026726,0.038746,0.387462,0.3112,81,100,71,2026-12-19T06:23:48.670Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,relaycore,RelayCore,relay,Standard,openai_chat,0.484328,2.533407,0.048433,0.484328,0.389,76,100,180,2026-12-19T06:23:50.045Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,dragon3api,DragonAPI,relay,Standard,openai_chat,0.290597,1.520044,,,0.4426,85,100,5,2026-12-19T06:23:48.731Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,nanogpt,NanoGPT,relay,Standard,openai_chat,1.4,7,0.14,1.4,1.092,30,100,243,2026-12-19T06:23:46.601Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,novita-ai,Novita AI,relay,Standard,openai_chat,2,10,0.2,2,1.56,0,100,55,2026-12-19T06:23:46.929Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,packyapi,PackyAPI,relay,Standard,openai_chat,0.968656,5.066815,,,1.4753,52,100,49,2026-12-19T06:23:41.603Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,ohmygpt,OhMyGPT,relay,Standard,openai_chat,2.145,11.22,0.2145,2.145,1.7226,-7,100,142,2026-12-19T06:23:42.782Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,poloapi,PoloAPI,relay,Standard,openai_chat,2.324774,12.160356,,,3.5408,-16,100,63,2026-12-19T06:23:44.223Z
+kimi-k3-1-pro,Kimi K3.1 Pro,kimi,moonshot-direct,Moonshot Kimi Official API,official,Standard,openai_chat,2,10,0.2,,1.56,0,100,82,2026-12-19T06:23:34.730Z
+kimi-k3,Kimi K3,kimi,hubcore,HubCore,relay,Standard,openai_chat,0.596096,2.980479,0.05961,0.596096,0.465,80,100,71,2026-12-19T06:23:48.669Z
+kimi-k3,Kimi K3,kimi,codeproxy,CodeProxy,relay,Standard,openai_chat,0.894144,4.470719,0.089414,0.894144,0.6974,70,99.9,58,2026-12-19T06:23:41.422Z
+kimi-k3,Kimi K3,kimi,relaycore,RelayCore,relay,Standard,openai_chat,0.74512,3.725599,0.074512,0.74512,0.5812,75,100,180,2026-12-19T06:23:50.043Z
+kimi-k3,Kimi K3,kimi,dragon3api,DragonAPI,relay,Standard,openai_chat,0.447072,2.23536,,,0.6706,85,100,5,2026-12-19T06:23:48.717Z
+kimi-k3,Kimi K3,kimi,nanogpt,NanoGPT,relay,Standard,openai_chat,0.45,9.6,0.13,,1.154,85,100,243,2026-12-19T06:23:46.603Z
+kimi-k3,Kimi K3,kimi,poixe,Poixe AI,relay,Standard,openai_chat,2.4,12,0.24,,1.872,20,100,189,2026-12-19T06:23:45.049Z
+kimi-k3,Kimi K3,kimi,novita-ai,Novita AI,relay,Standard,openai_chat,3,15,0.3,3,2.34,0,100,55,2026-12-19T06:23:46.935Z
+kimi-k3,Kimi K3,kimi,ohmygpt,OhMyGPT,relay,Standard,openai_chat,2.827,14.133,0.283,2.827,2.2051,6,100,142,2026-12-19T06:23:42.780Z
+kimi-k3,Kimi K3,kimi,packyapi,PackyAPI,relay,Standard,openai_chat,1.49024,7.451198,,,2.2354,50,100,49,2026-12-19T06:23:41.601Z
+kimi-k3,Kimi K3,kimi,poloapi,PoloAPI,relay,Standard,openai_chat,2.086336,10.431678,,,3.1295,30,100,63,2026-12-19T06:23:44.214Z
+kimi-k3,Kimi K3,kimi,moonshot-direct,Moonshot Kimi Official API,official,Standard,openai_chat,3,15,0.3,,2.34,0,100,82,2026-12-19T06:23:34.730Z
+qwen4-max,Qwen4-Max,qwen,novita-ai,Novita AI,relay,Standard,openai_chat,1.413,4.24,0.071,1.767,0.7634,6,100,55,2026-12-19T06:23:46.938Z
+qwen4-max,Qwen4-Max,qwen,nanogpt,NanoGPT,relay,Standard,openai_chat,1.413,4.24,0.071,1.767,0.7634,6,100,243,2026-12-19T06:23:46.615Z
+qwen4-max,Qwen4-Max,qwen,ohmygpt,OhMyGPT,relay,Standard,openai_chat,1.413,4.24,0.071,1.767,0.7634,6,100,142,2026-12-19T06:23:42.794Z
+qwen4-max,Qwen4-Max,qwen,packyapi,PackyAPI,relay,Standard,openai_chat,1.192192,3.576575,,,1.5498,21,100,49,2026-12-19T06:23:41.597Z
+qwen4-max,Qwen4-Max,qwen,qwen-direct,Alibaba Qwen Official API,official,Batch API (-50%),openai_chat,0.75,2.25,0.0375,,0.405,50,100,77,2026-12-19T06:23:34.730Z
+qwen4-max,Qwen4-Max,qwen,qwen-direct,Alibaba Qwen Official API,official,Standard,openai_chat,1.5,4.5,0.075,,0.81,0,100,77,2026-12-19T06:23:34.730Z
+qwen3-8-max,Qwen3.8-Max,qwen,dragon3api,DragonAPI,relay,Standard,openai_chat,0.268243,0.804729,,,0.3487,87,100,5,2026-12-19T06:23:48.708Z
+qwen3-8-max,Qwen3.8-Max,qwen,novita-ai,Novita AI,relay,Standard,openai_chat,2,6,0.25,2.5,1.2,0,100,55,2026-12-19T06:23:46.940Z
+qwen3-8-max,Qwen3.8-Max,qwen,nanogpt,NanoGPT,relay,Standard,openai_chat,2,6,0.25,2.5,1.2,0,100,243,2026-12-19T06:23:46.617Z
+qwen3-8-max,Qwen3.8-Max,qwen,ohmygpt,OhMyGPT,relay,Standard,openai_chat,1.485,4.4559,0.1854,1.8567,0.8909,26,100,142,2026-12-19T06:23:42.793Z
+qwen3-8-max,Qwen3.8-Max,qwen,packyapi,PackyAPI,relay,Standard,openai_chat,1.43063,4.29189,,,1.8598,28,100,49,2026-12-19T06:23:41.596Z
+qwen3-8-max,Qwen3.8-Max,qwen,poloapi,PoloAPI,relay,Standard,openai_chat,1.43063,4.29189,,,1.8598,28,100,63,2026-12-19T06:23:44.230Z
+qwen3-8-max,Qwen3.8-Max,qwen,qwen-direct,Alibaba Qwen Official API,official,Batch API (-50%),openai_chat,1,3,0.125,,0.6,50,100,77,2026-12-19T06:23:34.730Z
+qwen3-8-max,Qwen3.8-Max,qwen,qwen-direct,Alibaba Qwen Official API,official,Standard,openai_chat,2,6,0.25,,1.2,0,100,77,2026-12-19T06:23:34.730Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,dragon3api,DragonAPI,relay,Standard,openai_chat,0.041727,0.140828,,,0.0558,72,100,5,2026-12-19T06:23:48.730Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,novita-ai,Novita AI,relay,Standard,openai_chat,0.15,0.47,0.016,0.2,0.0898,0,100,55,2026-12-19T06:23:46.937Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,nanogpt,NanoGPT,relay,Standard,openai_chat,0.15,0.47,0.016,0.2,0.0898,0,100,243,2026-12-19T06:23:46.618Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,ohmygpt,OhMyGPT,relay,Standard,openai_chat,0.113,0.382,0.014,0.177,0.072,25,100,142,2026-12-19T06:23:42.791Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,packyapi,PackyAPI,relay,Standard,openai_chat,0.095375,0.321892,,,0.1276,36,100,49,2026-12-19T06:23:41.598Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,poloapi,PoloAPI,relay,Standard,openai_chat,0.095375,0.321892,,,0.1276,36,100,63,2026-12-19T06:23:44.227Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,qwen-direct,Alibaba Qwen Official API,official,Batch API (-50%),openai_chat,0.075,0.235,0.008,,0.0449,50,100,77,2026-12-19T06:23:34.730Z
+qwen3-8-flash,Qwen3.8-Flash,qwen,qwen-direct,Alibaba Qwen Official API,official,Standard,openai_chat,0.15,0.47,0.016,,0.0898,0,100,77,2026-12-19T06:23:34.730Z
