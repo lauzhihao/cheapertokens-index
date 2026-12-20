@@ -1,28 +1,28 @@
 slug,name,name_zh,category,api_host,protocols,payment_methods,uptime7_pct,median_ttfb_ms,samples7,website_url
-qwen-direct,Alibaba Qwen Official API,阿里云通义千问官方 API,official,dashscope-intl.aliyuncs.com,openai_chat,Card|Alipay|Enterprise Invoice,100,76,164,https://www.alibabacloud.com/en/solutions/generative-ai/qwen
-anthropic-direct,Anthropic Official API,Anthropic 官方 API,official,api.anthropic.com,anthropic_messages,Card|Enterprise Invoice,99.9,73,1565,https://www.anthropic.com/api
-deepseek-direct,DeepSeek Official API,DeepSeek 官方 API,official,api.deepseek.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,100,162,1564,https://platform.deepseek.com
-google-direct,Google Gemini Official API,Google Gemini 官方 API,official,generativelanguage.googleapis.com,gemini|openai_chat,Card|GCP Billing,100,38,1563,https://ai.google.dev
-moonshot-direct,Moonshot Kimi Official API,月之暗面 Kimi 官方 API,official,api.moonshot.ai,openai_chat|anthropic_messages,Card|Alipay|WeChat Pay|Invoice,100,81,164,https://platform.moonshot.ai
-openai-direct,OpenAI Official API,OpenAI 官方 API,official,api.openai.com,openai_chat|openai_responses,Card|Enterprise Invoice,99.9,63,1548,https://platform.openai.com
-xai-direct,xAI Grok Official API,xAI Grok 官方 API,official,api.x.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,99.9,58,1547,https://x.ai/api
-zhipu-direct,Zhipu GLM Official API,智谱 GLM 官方 API,official,api.z.ai,openai_chat|anthropic_messages,Card|Alipay|WeChat Pay|Invoice,100,72,164,https://docs.z.ai
-api2d,API2D,API2D,relay,openai.api2d.net,openai_chat|anthropic_messages,Alipay|WeChat Pay|Invoice,100,111,1175,https://api2d.com
-closeai,CloseAI,CloseAI,relay,api.openai-proxy.org,openai_chat|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,69,1176,https://www.closeai-asia.com
-codebot,CodeBot,CodeBot,relay,codebot.one,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,2,164,https://codebot.one
-codeproxy,CodeProxy,CodeProxy,relay,codeproxy.dev,openai_chat|openai_responses|anthropic_messages,Alipay|WeChat Pay|Invoice,99.9,57,1423,https://codeproxy.dev
-coderelay,CodeRelay,CodeRelay,relay,cdn.coderelay.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,99.9,127,1425,https://cdn.coderelay.cn
-dragon3api,DragonAPI,DragonAPI,relay,newapi.dragon3api.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,5,94,https://newapi.dragon3api.com
-fuel-api,Fuel API,Fuel API,relay,fuelapi.top,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Crypto,100,24,164,https://fuelapi.top
-hubcore,HubCore,HubCore,relay,api.hubcore.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,70,94,https://hubcore.cn
-nanogpt,NanoGPT,NanoGPT,relay,nano-gpt.com,openai_chat|openai_responses|anthropic_messages,Card|Crypto,100,242,179,https://nano-gpt.com
-neko-api,Neko API,猫肥 Neko API,relay,api.999555999.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|PayPal|Crypto,99.9,23,1427,https://www.999555999.com
-novita-ai,Novita AI,Novita AI,relay,api.novita.ai,openai_chat|anthropic_messages,Card|Stripe|Alipay|Invoice,100,50,179,https://novita.ai
-ohmygpt,OhMyGPT,OhMyGPT,relay,api.ohmygpt.com,openai_chat|anthropic_messages|gemini,Alipay|WeChat Pay|Crypto,100,137,973,https://www.ohmygpt.com
-packyapi,PackyAPI,PackyAPI,relay,www.packyapi.ai,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card,100,49,1161,https://www.packyapi.ai
-poixe,Poixe AI,Poixe AI,relay,api.poixe.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Card|Crypto,100,185,515,https://poixe.com
-poloapi,PoloAPI,PoloAPI,relay,poloai.top,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay,100,63,1169,https://poloai.top
-qunaapi,QunaAPI,去哪API,relay,api.qunaapi.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,30,164,https://qunaapi.com
-relaycore,RelayCore,RelayCore,relay,api.relaycore.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,178,94,https://relaycore.cn
-starlink-ai,StarLink AI,星链 AI,relay,aixlau.me,openai_chat|openai_responses|anthropic_messages,Alipay|WeChat Pay|Invoice,100,11,164,https://aixlau.me
-wukong-api,Wukong API,悟空API,relay,api.wukong.support,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Invoice,100,2,164,https://wukong.support
+qwen-direct,Alibaba Qwen Official API,阿里云通义千问官方 API,official,dashscope-intl.aliyuncs.com,openai_chat,Card|Alipay|Enterprise Invoice,100,76,372,https://www.alibabacloud.com/en/solutions/generative-ai/qwen
+anthropic-direct,Anthropic Official API,Anthropic 官方 API,official,api.anthropic.com,anthropic_messages,Card|Enterprise Invoice,99.9,104,1677,https://www.anthropic.com/api
+deepseek-direct,DeepSeek Official API,DeepSeek 官方 API,official,api.deepseek.com,openai_chat|anthropic_messages,Alipay|WeChat Pay|Card|Invoice,100,162,1676,https://platform.deepseek.com
+google-direct,Google Gemini Official API,Google Gemini 官方 API,official,generativelanguage.googleapis.com,gemini|openai_chat,Card|GCP Billing,100,33,1675,https://ai.google.dev
+moonshot-direct,Moonshot Kimi Official API,月之暗面 Kimi 官方 API,official,api.moonshot.ai,openai_chat|anthropic_messages,Card|Alipay|WeChat Pay|Invoice,100,84,372,https://platform.moonshot.ai
+openai-direct,OpenAI Official API,OpenAI 官方 API,official,api.openai.com,openai_chat|openai_responses,Card|Enterprise Invoice,99.9,66,1660,https://platform.openai.com
+xai-direct,xAI Grok Official API,xAI Grok 官方 API,official,api.x.ai,openai_chat|openai_responses|anthropic_messages,Card|Enterprise Invoice,99.9,63,1659,https://x.ai/api
+zhipu-direct,Zhipu GLM Official API,智谱 GLM 官方 API,official,api.z.ai,openai_chat|anthropic_messages,Card|Alipay|WeChat Pay|Invoice,100,71,372,https://docs.z.ai
+api2d,API2D,API2D,relay,openai.api2d.net,openai_chat|anthropic_messages,Alipay|WeChat Pay|Invoice,100,116,1383,https://api2d.com
+closeai,CloseAI,CloseAI,relay,api.openai-proxy.org,openai_chat|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,70,1384,https://www.closeai-asia.com
+codebot,CodeBot,CodeBot,relay,codebot.one,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,2,372,https://codebot.one
+codeproxy,CodeProxy,CodeProxy,relay,codeproxy.dev,openai_chat|openai_responses|anthropic_messages,Alipay|WeChat Pay|Invoice,99.9,56,1631,https://codeproxy.dev
+coderelay,CodeRelay,CodeRelay,relay,cdn.coderelay.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,99.9,126,1633,https://cdn.coderelay.cn
+dragon3api,DragonAPI,DragonAPI,relay,newapi.dragon3api.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,4,302,https://newapi.dragon3api.com
+fuel-api,Fuel API,Fuel API,relay,fuelapi.top,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Crypto,100,24,372,https://fuelapi.top
+hubcore,HubCore,HubCore,relay,api.hubcore.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,70,302,https://hubcore.cn
+nanogpt,NanoGPT,NanoGPT,relay,nano-gpt.com,openai_chat|openai_responses|anthropic_messages,Card|Crypto,100,792,387,https://nano-gpt.com
+neko-api,Neko API,猫肥 Neko API,relay,api.999555999.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|PayPal|Crypto,99.9,23,1635,https://www.999555999.com
+novita-ai,Novita AI,Novita AI,relay,api.novita.ai,openai_chat|anthropic_messages,Card|Stripe|Alipay|Invoice,100,54,387,https://novita.ai
+ohmygpt,OhMyGPT,OhMyGPT,relay,api.ohmygpt.com,openai_chat|anthropic_messages|gemini,Alipay|WeChat Pay|Crypto,100,138,1177,https://www.ohmygpt.com
+packyapi,PackyAPI,PackyAPI,relay,www.packyapi.ai,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Card,100,50,1369,https://www.packyapi.ai
+poixe,Poixe AI,Poixe AI,relay,api.poixe.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Card|Crypto,100,183,723,https://poixe.com
+poloapi,PoloAPI,PoloAPI,relay,poloai.top,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay,100,63,1377,https://poloai.top
+qunaapi,QunaAPI,去哪API,relay,api.qunaapi.com,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,30,372,https://qunaapi.com
+relaycore,RelayCore,RelayCore,relay,api.relaycore.cn,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|WeChat Pay|Invoice,100,180,302,https://relaycore.cn
+starlink-ai,StarLink AI,星链 AI,relay,aixlau.me,openai_chat|openai_responses|anthropic_messages,Alipay|WeChat Pay|Invoice,100,12,372,https://aixlau.me
+wukong-api,Wukong API,悟空API,relay,api.wukong.support,openai_chat|openai_responses|anthropic_messages|gemini,Alipay|Invoice,100,3,372,https://wukong.support
