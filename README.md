@@ -11,7 +11,7 @@ Daily automated open-data snapshots of verified AI LLM API pricing, prompt cachi
 - **Zero-Storage 6-Point API Relay Tester:** [cheapertokens.com/test](https://cheapertokens.com/test)
 - **Machine-Readable Endpoints:** [llms.txt](https://cheapertokens.com/llms.txt) · [llms-full.txt](https://cheapertokens.com/llms-full.txt) · [catalog.json](https://cheapertokens.com/api/v2/catalog.json) · [snapshot.json](https://cheapertokens.com/api/v2/snapshot.json)
 
-**Snapshot Stats:** `22` verified providers · `25` flagship models · `288` tracked offers · Last Catalog Sync `2026-12-29T06:25:40.054Z` · Last Probe Check `2026-12-29T08:35:48.197Z`
+**Snapshot Stats:** `22` verified providers · `25` flagship models · `289` tracked offers · Last Catalog Sync `2026-12-30T06:25:38.064Z` · Last Probe Check `2026-12-30T08:10:28.623Z`
 
 ---
 
@@ -21,31 +21,31 @@ Daily automated open-data snapshots of verified AI LLM API pricing, prompt cachi
 
 | Model & Tier | Lowest Verified Provider | Input $/1M | Output $/1M | Cache Read $/1M | Blended Coding | vs Official | 7d Uptime & P50 TTFB |
 | --- | --- | ---: | ---: | ---: | ---: | :---: | --- |
-| [Claude Opus 5.6](https://cheapertokens.com/models/claude-opus-5-6) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.389 | $1.94 | $0.019 | **$0.287** | -90% | 100.0% (92 ms) |
-| [Claude Sonnet 5.6](https://cheapertokens.com/models/claude-sonnet-5-6) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.194 | $0.971 | $0.019 | **$0.151** | -90% | 100.0% (92 ms) |
-| [Claude Opus 5.5](https://cheapertokens.com/models/claude-opus-5-5) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.389 | $1.94 | $0.019 | **$0.287** | -90% | 100.0% (92 ms) |
-| [Claude Fable 5.2](https://cheapertokens.com/models/claude-fable-5-2) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.777 | $3.89 | $0.019 | **$0.559** | -90% | 100.0% (92 ms) |
-| [Claude Sonnet 5.5](https://cheapertokens.com/models/claude-sonnet-5-5) (Standard) | [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | $0.215 | $1.08 | $0.011 | **$0.159** | -89% | 100.0% (23 ms) |
-| [Claude Haiku 5.5](https://cheapertokens.com/models/claude-haiku-5-5) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.012 | $0.06 | $0.0012 | **$0.0093** | -88% | 99.9% (104 ms) |
-| [GPT-6.3 Astra](https://cheapertokens.com/models/gpt-6-3-astra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.132 | $0.658 | $0.0066 | **$0.097** | -98% | 99.9% (104 ms) |
-| [GPT-6.2 Sol](https://cheapertokens.com/models/gpt-6-2-sol) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.033 | $0.164 | $0.0016 | **$0.024** | -98% | 99.9% (104 ms) |
-| [GPT-6.2 Astra](https://cheapertokens.com/models/gpt-6-2-astra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.132 | $0.658 | $0.0066 | **$0.097** | -98% | 99.9% (104 ms) |
-| [GPT-6.1 Terra](https://cheapertokens.com/models/gpt-6-1-terra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.016 | $0.082 | $0.0008 | **$0.012** | -98% | 99.9% (104 ms) |
-| [GPT-6 Luna](https://cheapertokens.com/models/gpt-6-luna) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.0016 | $0.0082 | $0.0002 | **$0.0013** | -98% | 99.9% (104 ms) |
-| [Gemini 4 Carbon](https://cheapertokens.com/models/gemini-4-carbon) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.299 | $1.49 | $0.015 | **$0.221** | -93% | 99.9% (104 ms) |
-| [Gemini 4 Neon](https://cheapertokens.com/models/gemini-4-neon) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.224 | $1.12 | $0.011 | **$0.166** | -93% | 100.0% (39 ms) |
-| [Gemini 4 Hydrogen](https://cheapertokens.com/models/gemini-4-hydrogen) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.112 | $0.56 | $0.0056 | **$0.083** | -93% | 100.0% (39 ms) |
-| [DeepSeek V4.1 Flash](https://cheapertokens.com/models/deepseek-v4-1-flash) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.0052 | $0.021 | $0.0001 | **$0.0032** | -98% | 100.0% (92 ms) |
-| [DeepSeek V4 Pro](https://cheapertokens.com/models/deepseek-v4-pro) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.023 | $0.068 | $0.0008 | **$0.012** | -98% | 100.0% (92 ms) |
-| [Grok 4.7](https://cheapertokens.com/models/grok-4-7) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.033 | $0.099 | $0.0082 | **$0.023** | -98% | 100.0% (39 ms) |
-| [GLM-5.4](https://cheapertokens.com/models/glm-5-4) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.167 | $0.586 | $0.042 | **$0.126** | -88% | 99.9% (104 ms) |
-| [GLM-5.3](https://cheapertokens.com/models/glm-5-3) (Standard) | [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | $0.055 | $0.163 | $0.009 | **$0.035** | -96% | 100.0% (23 ms) |
-| [GLM-5.3 Flash](https://cheapertokens.com/models/glm-5-3-flash) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.0078 | $0.026 | $0.0016 | **$0.0054** | -95% | 100.0% (92 ms) |
-| [Kimi K3.1 Pro](https://cheapertokens.com/models/kimi-k3-1-pro) (Standard) | [I Code Easy](https://cheapertokens.com/providers/icodeeasy) | $0.448 | $2.09 | $0.045 | **$0.335** | -78% | 100.0% (41 ms) |
-| [Kimi K3](https://cheapertokens.com/models/kimi-k3) (Standard) | [CodeProxy](https://cheapertokens.com/providers/codeproxy) | $0.897 | $4.48 | $0.09 | **$0.699** | -70% | 96.9% (56 ms) |
-| [Qwen4-Max](https://cheapertokens.com/models/qwen4-max) (Standard) | [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | $0.366 | $1.10 | $0.018 | **$0.198** | -76% | 100.0% (23 ms) |
-| [Qwen3.8-Max](https://cheapertokens.com/models/qwen3-8-max) (Batch API (-50%)) | [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | $1.00 | $3.00 | $0.125 | **$0.60** | -50% | 100.0% (76 ms) |
-| [Qwen3.8-Flash](https://cheapertokens.com/models/qwen3-8-flash) (Batch API (-50%)) | [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | $0.075 | $0.235 | $0.008 | **$0.045** | -50% | 100.0% (76 ms) |
+| [Claude Opus 5.6](https://cheapertokens.com/models/claude-opus-5-6) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.389 | $1.95 | $0.019 | **$0.288** | -90% | 100.0% (77 ms) |
+| [Claude Sonnet 5.6](https://cheapertokens.com/models/claude-sonnet-5-6) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.195 | $0.973 | $0.019 | **$0.152** | -90% | 100.0% (77 ms) |
+| [Claude Opus 5.5](https://cheapertokens.com/models/claude-opus-5-5) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.389 | $1.95 | $0.019 | **$0.288** | -90% | 100.0% (77 ms) |
+| [Claude Fable 5.2](https://cheapertokens.com/models/claude-fable-5-2) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.778 | $3.89 | $0.019 | **$0.56** | -90% | 100.0% (77 ms) |
+| [Claude Sonnet 5.5](https://cheapertokens.com/models/claude-sonnet-5-5) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.195 | $0.973 | $0.019 | **$0.152** | -90% | 100.0% (77 ms) |
+| [Claude Haiku 5.5](https://cheapertokens.com/models/claude-haiku-5-5) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.012 | $0.06 | $0.0012 | **$0.0093** | -88% | 99.9% (111 ms) |
+| [GPT-6.3 Astra](https://cheapertokens.com/models/gpt-6-3-astra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.132 | $0.658 | $0.0066 | **$0.098** | -98% | 99.9% (111 ms) |
+| [GPT-6.2 Sol](https://cheapertokens.com/models/gpt-6-2-sol) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.033 | $0.165 | $0.0016 | **$0.024** | -98% | 99.9% (111 ms) |
+| [GPT-6.2 Astra](https://cheapertokens.com/models/gpt-6-2-astra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.132 | $0.658 | $0.0066 | **$0.098** | -98% | 99.9% (111 ms) |
+| [GPT-6.1 Terra](https://cheapertokens.com/models/gpt-6-1-terra) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.016 | $0.082 | $0.0008 | **$0.012** | -98% | 99.9% (111 ms) |
+| [GPT-6 Luna](https://cheapertokens.com/models/gpt-6-luna) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.0016 | $0.0082 | $0.0002 | **$0.0013** | -98% | 99.9% (111 ms) |
+| [Gemini 4 Carbon](https://cheapertokens.com/models/gemini-4-carbon) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.299 | $1.50 | $0.015 | **$0.222** | -93% | 99.9% (111 ms) |
+| [Gemini 4 Neon](https://cheapertokens.com/models/gemini-4-neon) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.224 | $1.12 | $0.011 | **$0.166** | -93% | 100.0% (53 ms) |
+| [Gemini 4 Hydrogen](https://cheapertokens.com/models/gemini-4-hydrogen) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.112 | $0.561 | $0.0056 | **$0.083** | -93% | 100.0% (53 ms) |
+| [DeepSeek V4.1 Flash](https://cheapertokens.com/models/deepseek-v4-1-flash) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.0052 | $0.021 | $0.0001 | **$0.0032** | -98% | 100.0% (77 ms) |
+| [DeepSeek V4 Pro](https://cheapertokens.com/models/deepseek-v4-pro) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.023 | $0.068 | $0.0008 | **$0.012** | -98% | 100.0% (77 ms) |
+| [Grok 4.7](https://cheapertokens.com/models/grok-4-7) (Standard) | [Neko API](https://cheapertokens.com/providers/neko-api) | $0.033 | $0.099 | $0.0082 | **$0.023** | -98% | 100.0% (53 ms) |
+| [GLM-5.4](https://cheapertokens.com/models/glm-5-4) (Standard) | [tasksetly](https://cheapertokens.com/providers/tasksetly) | $0.168 | $0.587 | $0.042 | **$0.126** | -88% | 99.9% (111 ms) |
+| [GLM-5.3](https://cheapertokens.com/models/glm-5-3) (Standard) | [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | $0.055 | $0.164 | $0.009 | **$0.035** | -96% | 100.0% (19 ms) |
+| [GLM-5.3 Flash](https://cheapertokens.com/models/glm-5-3-flash) (Standard) | [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | $0.0079 | $0.026 | $0.0016 | **$0.0054** | -95% | 100.0% (77 ms) |
+| [Kimi K3.1 Pro](https://cheapertokens.com/models/kimi-k3-1-pro) (Standard) | [I Code Easy](https://cheapertokens.com/providers/icodeeasy) | $0.449 | $2.10 | $0.045 | **$0.335** | -78% | 100.0% (44 ms) |
+| [Kimi K3](https://cheapertokens.com/models/kimi-k3) (Standard) | [CodeProxy](https://cheapertokens.com/providers/codeproxy) | $0.898 | $4.49 | $0.09 | **$0.70** | -70% | 96.6% (56 ms) |
+| [Qwen4-Max](https://cheapertokens.com/models/qwen4-max) (Standard) | [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | $0.366 | $1.10 | $0.018 | **$0.198** | -76% | 100.0% (19 ms) |
+| [Qwen3.8-Max](https://cheapertokens.com/models/qwen3-8-max) (Batch API (-50%)) | [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | $1.00 | $3.00 | $0.125 | **$0.60** | -50% | 100.0% (77 ms) |
+| [Qwen3.8-Flash](https://cheapertokens.com/models/qwen3-8-flash) (Batch API (-50%)) | [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | $0.075 | $0.235 | $0.008 | **$0.045** | -50% | 100.0% (77 ms) |
 
 ---
 
@@ -55,28 +55,28 @@ Measured every 15 minutes via automated zero-token reachability probes. Organic 
 
 | Provider | Category | API Host | Protocols | 7d Uptime | Median TTFB | 7d Samples |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | official | `dashscope-intl.aliyuncs.com` | openai_chat | 100.0% | 76 ms | 1530 |
-| [Anthropic Official API](https://cheapertokens.com/providers/anthropic-direct) | official | `api.anthropic.com` | anthropic_messages | 100.0% | 117 ms | 1530 |
-| [DeepSeek Official API](https://cheapertokens.com/providers/deepseek-direct) | official | `api.deepseek.com` | openai_chat, anthropic_messages | 100.0% | 161 ms | 1530 |
-| [Google Gemini Official API](https://cheapertokens.com/providers/google-direct) | official | `generativelanguage.googleapis.com` | gemini, openai_chat | 100.0% | 47 ms | 1530 |
-| [Moonshot Kimi Official API](https://cheapertokens.com/providers/moonshot-direct) | official | `api.moonshot.ai` | openai_chat, anthropic_messages | 100.0% | 87 ms | 1530 |
-| [OpenAI Official API](https://cheapertokens.com/providers/openai-direct) | official | `api.openai.com` | openai_chat, openai_responses | 99.9% | 106 ms | 1530 |
-| [xAI Grok Official API](https://cheapertokens.com/providers/xai-direct) | official | `api.x.ai` | openai_chat, openai_responses, anthropic_messages | 100.0% | 96 ms | 1530 |
-| [Zhipu GLM Official API](https://cheapertokens.com/providers/zhipu-direct) | official | `api.z.ai` | openai_chat, anthropic_messages | 100.0% | 74 ms | 1530 |
-| [API2D](https://cheapertokens.com/providers/api2d) | relay | `openai.api2d.net` | openai_chat, anthropic_messages | 100.0% | 115 ms | 1530 |
-| [CloseAI](https://cheapertokens.com/providers/closeai) | relay | `api.openai-proxy.org` | openai_chat, anthropic_messages, gemini | 100.0% | 96 ms | 1530 |
-| [CodeProxy](https://cheapertokens.com/providers/codeproxy) | relay | `codeproxy.dev` | openai_chat, openai_responses, anthropic_messages | 96.9% | 56 ms | 1530 |
-| [DropRouter](https://cheapertokens.com/providers/droprouter) | relay | `droprouter.com` | openai_chat, openai_responses, anthropic_messages | 99.8% | 25 ms | 476 |
-| [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | relay | `api.cscxigua.com` | openai_chat, anthropic_messages | 100.0% | 23 ms | 22 |
-| [I Code Easy](https://cheapertokens.com/providers/icodeeasy) | relay | `api.icodeeasy.ai` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 41 ms | 699 |
-| [Khala](https://cheapertokens.com/providers/khala) | relay | `api.khala.online` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 56 ms | 1453 |
-| [NanoGPT](https://cheapertokens.com/providers/nanogpt) | relay | `nano-gpt.com` | openai_chat, openai_responses, anthropic_messages | 99.9% | 312 ms | 1530 |
-| [Neko API](https://cheapertokens.com/providers/neko-api) | relay | `api.999555999.com` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 39 ms | 1530 |
-| [Novita AI](https://cheapertokens.com/providers/novita-ai) | relay | `api.novita.ai` | openai_chat, anthropic_messages | 100.0% | 93 ms | 1530 |
-| [OhMyGPT](https://cheapertokens.com/providers/ohmygpt) | relay | `api.ohmygpt.com` | openai_chat, anthropic_messages, gemini | 99.5% | 172 ms | 1530 |
-| [Poixe AI](https://cheapertokens.com/providers/poixe) | relay | `api.poixe.com` | openai_chat, openai_responses, anthropic_messages, gemini | 99.9% | 231 ms | 1530 |
-| [tasksetly](https://cheapertokens.com/providers/tasksetly) | relay | `ai.tasksetly.com` | openai_chat, openai_responses, anthropic_messages, gemini | 99.9% | 104 ms | 1530 |
-| [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | relay | `api.790053500.com` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 92 ms | 1433 |
+| [Alibaba Qwen Official API](https://cheapertokens.com/providers/qwen-direct) | official | `dashscope-intl.aliyuncs.com` | openai_chat | 100.0% | 77 ms | 1514 |
+| [Anthropic Official API](https://cheapertokens.com/providers/anthropic-direct) | official | `api.anthropic.com` | anthropic_messages | 100.0% | 166 ms | 1514 |
+| [DeepSeek Official API](https://cheapertokens.com/providers/deepseek-direct) | official | `api.deepseek.com` | openai_chat, anthropic_messages | 100.0% | 161 ms | 1514 |
+| [Google Gemini Official API](https://cheapertokens.com/providers/google-direct) | official | `generativelanguage.googleapis.com` | gemini, openai_chat | 100.0% | 46 ms | 1514 |
+| [Moonshot Kimi Official API](https://cheapertokens.com/providers/moonshot-direct) | official | `api.moonshot.ai` | openai_chat, anthropic_messages | 100.0% | 83 ms | 1514 |
+| [OpenAI Official API](https://cheapertokens.com/providers/openai-direct) | official | `api.openai.com` | openai_chat, openai_responses | 99.9% | 127 ms | 1514 |
+| [xAI Grok Official API](https://cheapertokens.com/providers/xai-direct) | official | `api.x.ai` | openai_chat, openai_responses, anthropic_messages | 100.0% | 113 ms | 1514 |
+| [Zhipu GLM Official API](https://cheapertokens.com/providers/zhipu-direct) | official | `api.z.ai` | openai_chat, anthropic_messages | 100.0% | 77 ms | 1514 |
+| [API2D](https://cheapertokens.com/providers/api2d) | relay | `openai.api2d.net` | openai_chat, anthropic_messages | 100.0% | 98 ms | 1514 |
+| [CloseAI](https://cheapertokens.com/providers/closeai) | relay | `api.openai-proxy.org` | openai_chat, anthropic_messages, gemini | 100.0% | 158 ms | 1514 |
+| [CodeProxy](https://cheapertokens.com/providers/codeproxy) | relay | `codeproxy.dev` | openai_chat, openai_responses, anthropic_messages | 96.6% | 56 ms | 1514 |
+| [DropRouter](https://cheapertokens.com/providers/droprouter) | relay | `droprouter.com` | openai_chat, openai_responses, anthropic_messages | 99.9% | 25 ms | 708 |
+| [Fruit AI](https://cheapertokens.com/providers/fruit-ai) | relay | `api.cscxigua.com` | openai_chat, anthropic_messages | 100.0% | 19 ms | 254 |
+| [I Code Easy](https://cheapertokens.com/providers/icodeeasy) | relay | `api.icodeeasy.ai` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 44 ms | 931 |
+| [Khala](https://cheapertokens.com/providers/khala) | relay | `api.khala.online` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 78 ms | 1514 |
+| [NanoGPT](https://cheapertokens.com/providers/nanogpt) | relay | `nano-gpt.com` | openai_chat, openai_responses, anthropic_messages | 99.8% | 954 ms | 1514 |
+| [Neko API](https://cheapertokens.com/providers/neko-api) | relay | `api.999555999.com` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 53 ms | 1514 |
+| [Novita AI](https://cheapertokens.com/providers/novita-ai) | relay | `api.novita.ai` | openai_chat, anthropic_messages | 100.0% | 93 ms | 1514 |
+| [OhMyGPT](https://cheapertokens.com/providers/ohmygpt) | relay | `api.ohmygpt.com` | openai_chat, anthropic_messages, gemini | 99.6% | 213 ms | 1514 |
+| [Poixe AI](https://cheapertokens.com/providers/poixe) | relay | `api.poixe.com` | openai_chat, openai_responses, anthropic_messages, gemini | 99.9% | 227 ms | 1514 |
+| [tasksetly](https://cheapertokens.com/providers/tasksetly) | relay | `ai.tasksetly.com` | openai_chat, openai_responses, anthropic_messages, gemini | 99.9% | 111 ms | 1514 |
+| [Xinwang Neko API](https://cheapertokens.com/providers/xinwang) | relay | `api.790053500.com` | openai_chat, openai_responses, anthropic_messages, gemini | 100.0% | 77 ms | 1514 |
 
 ---
 
